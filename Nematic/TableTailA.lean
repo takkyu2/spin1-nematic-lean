@@ -1,0 +1,1307 @@
+module
+
+public import Nematic.ShortRow
+
+/-!
+# Four-site actions for tail
+-/
+
+@[expose] public section
+noncomputable section
+namespace Nematic.Tile.Catalog
+
+set_option maxRecDepth 8000
+set_option maxHeartbeats 0
+
+def tail1 : Block where
+  ops := [
+    ⟨345855436027,[(false,2,1),(false,3,0),(true,3,2)],28,true,true,true,(2,1)⟩,
+    ⟨-398529922947,[(false,3,0),(true,3,2),(false,2,1)],29,true,true,true,(2,1)⟩,
+    ⟨-151659925703,[(false,2,1),(false,3,2),(true,3,0)],36,false,true,true,(2,1)⟩,
+    ⟨322383480901,[(false,3,2),(true,3,0),(false,2,1)],37,false,true,true,(2,1)⟩,
+    ⟨213319609164,[(true,2,1),(false,3,0),(true,3,2)],48,true,true,true,(2,1)⟩,
+    ⟨-226556696160,[(false,3,0),(true,3,2),(true,2,1)],49,true,true,true,(2,1)⟩,
+    ⟨-255761438462,[(true,2,1),(false,3,2),(true,3,0)],56,false,true,true,(2,1)⟩,
+    ⟨639401909939,[(false,3,2),(true,3,0),(true,2,1)],57,false,true,true,(2,1)⟩,
+    ⟨-137469133765,[(false,0,3),(false,2,3),(true,2,1)],72,false,false,false,(1,1)⟩,
+    ⟨485519968102,[(false,2,3),(true,2,1),(false,0,3)],73,false,false,false,(1,1)⟩,
+    ⟨-50512632674,[(true,0,3),(false,2,1),(true,2,3)],80,false,true,false,(1,1)⟩,
+    ⟨49809416287,[(false,2,1),(true,2,3),(true,0,3)],81,false,true,false,(1,1)⟩,
+    ⟨-161437436580,[(false,2,1),(true,2,3),(true,3,0)],83,false,true,true,(1,1)⟩,
+    ⟨-161437436580,[(false,2,3),(true,2,1),(true,0,3)],93,false,false,false,(1,1)⟩,
+    ⟨-161437436580,[(false,2,3),(true,2,1),(true,3,0)],95,false,false,true,(1,1)⟩,
+    ⟨-38922071813,[(true,1,2),(true,3,0)],100,true,true,false,(0,1)⟩,
+    ⟨-245069113001,[(true,1,2),(false,3,0)],101,true,true,false,(0,1)⟩,
+    ⟨110322212742,[(true,3,0),(false,2,1)],106,false,true,true,(2,1)⟩,
+    ⟨-129820810037,[(false,1,2),(false,3,0)],118,true,true,false,(0,1)⟩,
+    ⟨-681886923795,[(false,1,2),(false,1,3)],125,true,true,false,(0,1)⟩,
+    ⟨-492629988086,[(true,3,1)],7,false,true,true,(2,1)⟩]
+  data s := stored (if s < 40 then
+      (if s < 20 then
+        (if s < 10 then
+          (if s < 5 then
+            (if s < 2 then
+              (if s < 1 then
+                0xfe8604e5d170001 else
+                0xffc38c27499636fec278be87da022) else
+              (if s < 3 then
+                0xffeca785d7f16d0044c3cd899948ff8938378e383d005b1f59768a38ffff8527e0bb24ff6fb1cccedd19004b0f8d884514fed59a618c4e0cffdcb05d2f3908ff455802b5e204a else
+                (if s < 4 then
+                  0xff613c5f43ed36ff24c8868d83122 else
+                  0x1002d36f454346d001412be6e9148ff3decbc732639003084caa13624ffdffe337c3b18ff613c5f43ed14ffdffe337c3b0cffdcb05d2f39048))) else
+            (if s < 7 then
+              (if s < 6 then
+                0xffcb335b1f1f7efff43d36649e6f00164fb8b1e55aff547862b7d84f00bdbbc034344affcb402b29a042ffac4beccc323affb8b0a48da026ff65e894bd711effa123cb583b1affbc5bb8ba7716ffc4736e29020ec else
+                0xfef63938e3a46d0082316e104748ff8ba52ca17a3cff87263eedf638fef45ad2363624ffdeeaee764f18ff6e75ef221d14ff4a8e4e94040cffdffe337c3b08fed59a618c4e04a) else
+              (if s < 8 then
+                0x100570db25d217efff61e45144e72fe7bd64d1e016eff30eed165c75b00a1a2d0acc64eff547862b7d84affdeeaee764f42febf0b8f7f513eff4e74229e583b0031aad6eb4c2aff613c5f43ed2700710b3ec7661effe6027395bb16ff1a99edda140effc4736e29020af else
+                (if s < 9 then
+                  0x1002738877f22910001bf820f1585000337f7f3cd80ffd7dbfa9f9e78ffdffe337c3b74fe5349aef2a7710043f5f19f0961009c040bc86d5d0031aad6eb4c550081451734cc50fff43d36649e4cfffc060a146344ff644c69237f4100525125b98e30ffdcb05d2f392cff92a16cc933290049b27b496b20fffc060a14631cff24c5e160e4113 else
+                  0xff613c5f43ed36ff24c8868d83062)))) else
+          (if s < 15 then
+            (if s < 12 then
+              (if s < 11 then
+                0xffee455180c26cff66c1eb42133cffac4beccc3238ffcb402b29a024ffcb402b29a018ff6e75ef221d0cff613c5f43ed09004b0f8d8845048 else
+                0x100185fc0c17472ffe6027395bb6effa471a1a53d5affe9356f2ed64eff8121fed47642ffd2c29cb3393eff3decbc73263b008fd35b11de2b004b0f8d88451affe6027395bb0effbc5bb8ba770ab) else
+              (if s < 13 then
+                0x100672983dbb46cff92e7362f3948ffd2479e0b533cffc4736e290238ff8acc7e479a24ff516da37c4418ffcb402b29a014ffdeeaee764f0cffdffe337c3b08ff6fb1cccedd04a else
+                (if s < 14 then
+                  0x1005f509048287f00235539688272ff04600602295aff931e72f2494eff778c17f5d24aff191e0e54c442fee25e5e18633effab3e5ea5db3b0082316e10472b00144102bfe31f004b0f8d884516ffa123cb583b0ac else
+                  0x10001bf820f1590ff72ad32dd4684fffaf51a08c680ff51de15652d78ffd43b69e0d974fff4f0d9ef46710105cd47991660ffb2538ecaf85d000e5b341a85550031650d854650ff3decbc73264cff76c6fcf3fa44fff5fe68159d4100ec6890fc1d30fff43d36649e2cffede020a1f629002fb4eedf262100213f8f61021cfffc060a1463113))) else
+            (if s < 17 then
+              (if s < 16 then
+                0xff1a99edda147eff7475c72ddc72ff413a92c0285aff4b1eb87b4a4effdffe337c3b42ffc2b2d0c4f43effb74882670e2b00710b3ec76626ff1a99edda141f00144102bfe31b00710b3ec7660eff65e894bd710ac else
+                0x1000337f7f3cd90fffaf51a08c684ff1a99edda14810014f2a6730b78ff613c5f43ed74ff09f7af3a9061006709a6dd035cff5e8fdf791d5100babdba10d144ffa335c3f87d40ffa335c3f87d310094c208d1b028ff1a99edda1421002fb4eedf261d0049b27b496b10f) else
+              (if s < 18 then
+                0xffcb335b1f1f9700570db25d2193005f5090482886ff1a99edda148300710b3ec7667aff43bee7294d76ffdcb05d2f3966ffdc14b319bb62ff02602a9c285efed34a9267b452ffc4736e290246ffe6027395bb33000d9f18b9652eff1a99edda1422e else
+                (if s < 19 then
+                  0xffaae86b05016d0031aad6eb4c4900144102bfe33d0003c03215e538ff87b7805c8624ff8acc7e479a18ffcb402b29a014fef45ad236360d003084caa13608ffff8527e0bb04a else
+                  0x100710b3ec7667effea5b7b78ec72ff613c5f43ed6eff8acc7e479a5b00624268d0ac4effcb402b29a04affb39d4508c642ffe9356f2ed63efffbc4f5cad63b0031aad6eb4c2b00710b3ec7661eff613c5f43ed0effb8b0a48da00ad))))) else
+        (if s < 30 then
+          (if s < 25 then
+            (if s < 22 then
+              (if s < 21 then
+                0xffd7dbfa9f9e90ff51de15652d850014f2a6730b80ff61ce796ffc79000d3527d06f74ff6966a11d227100babdba10d160ffede020a1f65d00766ea474e5550037929beb6150ffb6a0911ddb45002fb4eedf2641017c3bec0dfb30ffede020a1f6290094c208d1b020ffede020a1f61cff92a16cc933111 else
+                0xff43bee7294d7effcb402b29a05aff6e75ef221d4f003f4cc3ece34aff2c7c8a6d8d430031aad6eb4c26ffb74882670e1f0082316e10471b008fd35b11de170031aad6eb4c0ea) else
+              (if s < 23 then
+                0xffdffe337c3b90ffd43b69e0d984ff613c5f43ed81000d3527d06f790031aad6eb4c5d00649955938c5500766ea474e5510050869724fb4cff6f97935e72450050869724fb30fff43d36649e1cffdcb05d2f3910c else
+                (if s < 24 then
+                  0xfff61e45144e9300185fc0c1748b00235539688286ff7475c72ddc82ffea5b7b78ec7b004b0f8d8845670066e969108d56ffe6027395bb52ffac4beccc3246fff43d36649e33000d9f18b96522b else
+                  0xfe5349aef2a790fff4f0d9ef4684ff6966a11d2278febdcfb1d291610088ff3f364e5d0050869724fb550049b27b496b51000c654c0e5f44fec59ecb5e9a310050869724fb2d017c3bec0dfb28ffa335c3f87d2100ec6890fc1d1d00525125b98e10e))) else
+            (if s < 27 then
+              (if s < 26 then
+                0xfff43d36649e96fe7bd64d1e0192ffe6027395bb8aff613c5f43ed7affb74882670e66ff5f5dbb63ad6300f33cacd7ad5eff8938378e385700a2b615b2b2530045ebd9ab2f46ff1a99edda1432fff43d36649e2effe6027395bb22d else
+                0xffeca785d7f19d002d36f4543498fef63938e3a494ffee455180c28d00672983dbb488ffaae86b05017d000d9f18b96568ff009c616fcf64fff43d36649e58ff0278b08dd234a) else
+              (if s < 28 then
+                0xff613c5f43ed12ff613c5f43ed06ffc38c274996023 else
+                (if s < 29 then
+                  0x1000d9f18b9656cfff43d36649e48ffe6027395bb3cfff6eb9608a2390003c03215e524ffc4736e290218ffac4beccc3214ff87263eedf60cff3decbc732609005b1f59768a04a else
+                  0xffdcb05d2f397f004b0f8d884572ffb74882670e6f002d36f454344affee455180c23efffbc4f5cad626ffab3e5ea5db1aff3decbc732616ff4e74229e580effac4beccc320aa)))) else
+          (if s < 35 then
+            (if s < 32 then
+              (if s < 31 then
+                0xff009c616fcf6cff613c5f43ed48ff1a99edda143cffe6027395bb3900144102bfe324ffd2479e0b5318ff66c1eb421314ff8ba52ca17a0cff8938378e38049 else
+                0xffdc14b319bb7eff5f5dbb63ad6f005f509048285b00570db25d214eff4de3e51bde4b00710b3ec76642ff1a99edda143effee455180c23affe9356f2ed626ffc2b2d0c4f41efee25e5e18631affd2c29cb33916febf0b8f7f510ed) else
+              (if s < 33 then
+                0x10043f5f19f09910105cd47991684ff09f7af3a908100babdba10d178febdcfb1d29170fffaf51a08c65d000337f7f3cd50ff613c5f43ed4d0014f2a6730b44ff1a99edda1441002fb4eedf2628ffa335c3f87d20fff5fe68159d1cff644c69237f10e else
+                (if s < 34 then
+                  0xff02602a9c287f00f33cacd7ad6f0023553968824b00710b3ec7663eff2c7c8a6d8d2affb39d4508c626ffdffe337c3b1eff191e0e54c41aff8121fed47616ffdeeaee764f0effcb402b29a00ab else
+                  0x1009c040bc86d90ffb2538ecaf885006709a6dd0380ffede020a1f6790031aad6eb4c750088ff3f364e70fffaf51a08c660ff72ad32dd465cffdffe337c3b54ffd7dbfa9f9e50ffd43b69e0d94cff7bc19cd4a4450014f2a6730b41000c654c0e5f30ff6f97935e722cffb6a0911ddb2900babdba10d120ff76c6fcf3fa1cfffc060a1463113))) else
+            (if s < 37 then
+              (if s < 36 then
+                0x100164fb8b1e596ff30eed165c792ffa471a1a53d8aff046006022986ff413a92c02882ff8acc7e479a7affcb402b29a077005f5090482862fff61e45144e570045ebd9ab2f32ffac4beccc322effc4736e290222c else
+                0xfff43d36649e6cff613c5f43ed3cfff43d36649e390031aad6eb4c24ff92e7362f39190082316e10470d001412be6e91090044c3cd8999048) else
+              (if s < 38 then
+                0x10066e969108d72ff8938378e386efff61e45144e5affea5b7b78ec4f00235539688242ff4de3e51bde3f002d36f454343b003f4cc3ece32affcb402b29a026ff778c17f5d21aff547862b7d80f00bdbbc034340ac else
+                (if s < 39 then
+                  0x10031aad6eb4c91000e5b341a858500766ea474e57900649955938c750050869724fb70ffdffe337c3b5d000d3527d06f50ffd43b69e0d944ff613c5f43ed410050869724fb2cff3decbc73261cfff43d36649e10c else
+                  0xfed34a9267b47effe6027395bb7300a2b615b2b26efddd12ac61ee4effea5b7b78ec4b00570db25d213eff6e75ef221d2b00624268d0ac26ff4b1eb87b4a1eff931e72f2491affe9356f2ed61700a1a2d0acc60eff547862b7d80ad)))))) else
+      (if s < 60 then
+        (if s < 50 then
+          (if s < 45 then
+            (if s < 42 then
+              (if s < 41 then
+                0x10081451734cc910031650d854684ff5e8fdf791d810037929beb617900766ea474e5750049b27b496b71000337f7f3cd60ffd7dbfa9f9e5d000d3527d06f54fdf36c7a73c651000d3527d06f4cffd7dbfa9f9e45000337f7f3cd410049b27b496b3100766ea474e52d0037929beb6128ff5e8fdf791d210031650d85461d0081451734cc113 else
+                0xff547862b7d89700a1a2d0acc692ffe9356f2ed68aff931e72f24986ff4b1eb87b4a8300624268d0ac7aff6e75ef221d7700570db25d2162ffea5b7b78ec56fddd12ac61ee5300a2b615b2b232ffe6027395bb2efed34a9267b422d) else
+              (if s < 43 then
+                0xfff43d36649e90ff3decbc7326850050869724fb74ff613c5f43ed60ffd43b69e0d95d000d3527d06f50ffdffe337c3b450050869724fb3100649955938c2d00766ea474e529000e5b341a851d0031aad6eb4c10c else
+                (if s < 44 then
+                  0x100bdbbc0343496ff547862b7d892ff778c17f5d286ffcb402b29a07b003f4cc3ece377002d36f4543466ff4de3e51bde630023553968825effea5b7b78ec52fff61e45144e46ff8938378e38330066e969108d2ec else
+                  0x10044c3cd89999d001412be6e91990082316e104794ff92e7362f39890031aad6eb4c7cfff43d36649e68ff613c5f43ed64fff43d36649e348))) else
+            (if s < 47 then
+              (if s < 46 then
+                0xffc4736e29027effac4beccc32730045ebd9ab2f6efff61e45144e4b005f509048283effcb402b29a02aff8acc7e479a26ff413a92c0281eff04600602291affa471a1a53d16ff30eed165c70f00164fb8b1e50ac else
+                0xfffc060a146390ff76c6fcf3fa8500babdba10d180ffb6a0911ddb78ff6f97935e7275000c654c0e5f710014f2a6730b60ff7bc19cd4a45cffd43b69e0d954ffd7dbfa9f9e50ffdffe337c3b4cff72ad32dd4644fffaf51a08c6410088ff3f364e310031aad6eb4c2cffede020a1f629006709a6dd0320ffb2538ecaf81d009c040bc86d113) else
+              (if s < 48 then
+                0xffcb402b29a096ffdeeaee764f92ff8121fed4768aff191e0e54c486ffdffe337c3b82ffb39d4508c67aff2c7c8a6d8d7700710b3ec766630023553968825700f33cacd7ad32ff02602a9c2822b else
+                (if s < 49 then
+                  0xff644c69237f90fff5fe68159d84ffa335c3f87d81002fb4eedf2678ff1a99edda14610014f2a6730b5cff613c5f43ed55000337f7f3cd50fffaf51a08c644febdcfb1d2913100babdba10d128ff09f7af3a90210105cd4799161d0043f5f19f0910e else
+                  0xfebf0b8f7f5192ffd2c29cb3398afee25e5e186386ffc2b2d0c4f482ffe9356f2ed67affee455180c266ff1a99edda146300710b3ec7665eff4de3e51bde5700570db25d2153005f5090482846ff5f5dbb63ad32ffdc14b319bb22d)))) else
+          (if s < 55 then
+            (if s < 52 then
+              (if s < 51 then
+                0xff8938378e389cff8ba52ca17a94ff66c1eb42138cffd2479e0b538900144102bfe37cffe6027395bb68ff1a99edda1464ff613c5f43ed58ff009c616fcf349 else
+                0xffac4beccc3296ff4e74229e5892ff3decbc73268affab3e5ea5db86fffbc4f5cad67affee455180c263002d36f4543456ffb74882670e33004b0f8d88452effdcb05d2f3922a) else
+              (if s < 53 then
+                0x1005b1f59768a9cff3decbc732698ff87263eedf694ffac4beccc328cffc4736e2902890003c03215e57cfff6eb9608a268ffe6027395bb64fff43d36649e59000d9f18b96534a else
+                (if s < 54 then
+                  0xffc38c2749969eff613c5f43ed9aff613c5f43ed8e3 else
+                  0xff0278b08dd26cfff43d36649e48ff009c616fcf3d000d9f18b96538ffaae86b05012500672983dbb418ffee455180c214fef63938e3a40d002d36f4543408ffeca785d7f104a))) else
+            (if s < 57 then
+              (if s < 56 then
+                0xffe6027395bb7efff43d36649e72ff1a99edda146f0045ebd9ab2f5b00a2b615b2b24eff8938378e384b00f33cacd7ad42ff5f5dbb63ad3effb74882670e3aff613c5f43ed26ffe6027395bb16fe7bd64d1e010efff43d36649e0ad else
+                0x100525125b98e9100ec6890fc1d84ffa335c3f87d81017c3bec0dfb790050869724fb74fec59ecb5e9a71000c654c0e5f5d0049b27b496b510050869724fb4d0088ff3f364e44febdcfb1d29140ff6966a11d2228fff4f0d9ef461cfe5349aef2a710e) else
+              (if s < 58 then
+                0x1000d9f18b9657efff43d36649e6effac4beccc325affe6027395bb4f0066e969108d4b004b0f8d88453affea5b7b78ec26ff7475c72ddc1f0023553968821b00185fc0c17416fff61e45144e0eb else
+                (if s < 59 then
+                  0xffdcb05d2f3990fff43d36649e850050869724fb70ff6f97935e725d0050869724fb5500766ea474e55100649955938c4d0031aad6eb4c45000d3527d06f28ff613c5f43ed20ffd43b69e0d91cffdffe337c3b10c else
+                  0x10031aad6eb4c93008fd35b11de8b0082316e104786ffb74882670e830031aad6eb4c7aff2c7c8a6d8d5f003f4cc3ece356ff6e75ef221d52ffcb402b29a046ff43bee7294d22a))))) else
+        (if s < 70 then
+          (if s < 65 then
+            (if s < 62 then
+              (if s < 61 then
+                0xff92a16cc93390ffede020a1f6850094c208d1b080ffede020a1f679017c3bec0dfb71002fb4eedf2660ffb6a0911ddb5d0037929beb615100766ea474e54cffede020a1f64500babdba10d140ff6966a11d2231000d3527d06f2cff61ce796ffc290014f2a6730b20ff51de15652d1cffd7dbfa9f9e111 else
+                0xffb8b0a48da096ff613c5f43ed9300710b3ec766830031aad6eb4c76fffbc4f5cad666ffe9356f2ed662ffb39d4508c65effcb402b29a05700624268d0ac52ff8acc7e479a46ff613c5f43ed32ffea5b7b78ec2f00710b3ec76622d) else
+              (if s < 63 then
+                0xffff8527e0bb9d003084caa13698fef45ad2363694ffcb402b29a08cff8acc7e479a88ff87b7805c867d0003c03215e56900144102bfe3650031aad6eb4c58ffaae86b050134a else
+                (if s < 64 then
+                  0xff1a99edda147f000d9f18b96572ffe6027395bb6effc4736e29025afed34a9267b44eff02602a9c2842ffdc14b319bb3effdcb05d2f393aff43bee7294d2b00710b3ec76626ff1a99edda141f005f509048281b00570db25d210effcb335b1f1f0ae else
+                  0x10049b27b496b91002fb4eedf2684ff1a99edda14810094c208d1b078ffa335c3f87d70ffa335c3f87d6100babdba10d15cff5e8fdf791d51006709a6dd0344ff09f7af3a9040ff613c5f43ed2d0014f2a6730b28ff1a99edda1420fffaf51a08c61d000337f7f3cd10f))) else
+            (if s < 67 then
+              (if s < 66 then
+                0xff65e894bd719700710b3ec7669300144102bfe386ff1a99edda148300710b3ec7667affb74882670e76ffc2b2d0c4f462ffdffe337c3b5eff4b1eb87b4a52ff413a92c02846ff7475c72ddc2eff1a99edda1422c else
+                0xfffc060a14639100213f8f610285002fb4eedf2680ffede020a1f678fff43d36649e7500ec6890fc1d70fff5fe68159d60ff76c6fcf3fa5cff3decbc7326550031650d854651000e5b341a854cffb2538ecaf8450105cd47991640fff4f0d9ef4630ffd43b69e0d92cff51de15652d28fffaf51a08c620ff72ad32dd461d0001bf820f15113) else
+              (if s < 68 then
+                0xffa123cb583b97004b0f8d88458b00144102bfe3830082316e104776ffab3e5ea5db66fee25e5e186362ff191e0e54c45eff778c17f5d256ff931e72f24952ff0460060229470023553968822f005f5090482822c else
+                (if s < 69 then
+                  0xff6fb1cccedd9cffdffe337c3b98ffdeeaee764f94ffcb402b29a08cff516da37c4488ff8acc7e479a7cffc4736e290268ffd2479e0b5364ff92e7362f395900672983dbb434a else
+                  0xffbc5bb8ba7796ffe6027395bb93004b0f8d884587008fd35b11de76ff3decbc732666ffd2c29cb33962ff8121fed4765effe9356f2ed652ffa471a1a53d46ffe6027395bb3300185fc0c1742eb)))) else
+          (if s < 75 then
+            (if s < 72 then
+              (if s < 71 then
+                0x1004b0f8d88459cff613c5f43ed98ff6e75ef221d94ffcb402b29a088ffcb402b29a07cffac4beccc3268ff66c1eb421364ffee455180c2348 else
+                0xff24c8868d839aff613c5f43ed6a2) else
+              (if s < 73 then
+                0xff24c5e160e490fffc060a1463850049b27b496b80ff92a16cc93378ffdcb05d2f397500525125b98e70ff644c69237f60fffc060a14635cfff43d36649e550081451734cc510031aad6eb4c4d009c040bc86d450043f5f19f0940fe5349aef2a730ffdffe337c3b2cffd7dbfa9f9e29000337f7f3cd210001bf820f151d002738877f22113 else
+                (if s < 74 then
+                  0xffc4736e290296ff1a99edda1492ffe6027395bb8b00710b3ec76682ff613c5f43ed7b0031aad6eb4c76ff4e74229e5866febf0b8f7f5162ffdeeaee764f5eff547862b7d85700a1a2d0acc652ff30eed165c746fe7bd64d1e0132fff61e45144e2f00570db25d2122f else
+                  0xfed59a618c4e9cffdffe337c3b98ff4a8e4e940494ff6e75ef221d8cffdeeaee764f88fef45ad236367cff87263eedf668ff8ba52ca17a650082316e104758fef63938e3a434a))) else
+            (if s < 78 then
+              (if s < 76 then
+                0xffc4736e290292ffbc5bb8ba778affa123cb583b86ff65e894bd7182ffb8b0a48da07affac4beccc3266ffcb402b29a05f00bdbbc0343456ff547862b7d85300164fb8b1e546fff43d36649e32ffcb335b1f1f22c else
+                (if s < 77 then
+                  0xffdcb05d2f399cffdffe337c3b94ff613c5f43ed8cffdffe337c3b89003084caa1367cff3decbc732669001412be6e9159002d36f45434348 else
+                  0xff24c8868d838eff613c5f43ed6a2)) else
+              (if s < 79 then
+                0xff455802b5e29cffdcb05d2f3998fed59a618c4e95004b0f8d88458cff6fb1cccedd88ffff8527e0bb7d005b1f59768a68ff8938378e38650044c3cd899958ffeca785d7f134a else
+                (if s < 80 then
+                  0xfec278be87da9effc38c2749966a2 else
+                  0xfe8604e5d170a01)))))))
+
+theorem tail1_valid : tail1.valid = true := by decide +kernel
+
+def tail2 : Block where
+  ops := [
+    ⟨-252073764941,[(false,3,2),(false,1,0),(true,1,2)],58,false,true,true,(2,1)⟩,
+    ⟨146842178107,[(false,2,3),(true,2,1),(false,0,1)],59,false,false,true,(3,1)⟩,
+    ⟨338312030345,[(false,2,3),(false,1,2),(true,1,0)],76,false,false,true,(2,1)⟩,
+    ⟨447029595619,[(false,1,0),(false,2,1),(true,2,3)],76,false,true,true,(3,1)⟩,
+    ⟨-853691846497,[(false,1,2),(true,1,0),(false,2,3)],77,false,false,true,(2,1)⟩,
+    ⟨-877159117548,[(false,2,1),(true,2,3),(false,1,0)],77,false,true,true,(3,1)⟩,
+    ⟨263591709463,[(true,0,1),(false,2,3),(true,2,1)],78,false,false,true,(3,1)⟩,
+    ⟨336735751548,[(true,3,2),(false,1,0),(true,1,2)],78,false,true,true,(2,1)⟩,
+    ⟨-150618853741,[(false,2,3),(true,2,1),(true,0,1)],79,false,false,true,(3,1)⟩,
+    ⟨-375038428562,[(false,1,0),(true,1,2),(true,3,2)],79,false,true,true,(2,1)⟩,
+    ⟨337167128329,[(true,1,0),(false,2,1),(true,2,3)],96,false,true,true,(3,1)⟩,
+    ⟨-31991026267,[(false,2,1),(true,2,3),(true,1,0)],97,false,true,true,(3,1)⟩,
+    ⟨28233285961,[(true,3,2),(true,1,0)],98,true,true,true,(4,1)⟩,
+    ⟨50827199684,[(false,0,1),(true,2,3)],99,true,true,false,(1,1)⟩,
+    ⟨71241456385,[(false,3,2),(true,1,0)],99,true,true,true,(4,1)⟩,
+    ⟨746596888524,[(false,3,2),(false,1,0)],117,true,true,true,(4,1)⟩,
+    ⟨180912445913,[(false,2,1),(false,1,0),(true,1,2)],64,false,true,true,(2,1)⟩,
+    ⟨-88335281241,[(false,2,3),(true,2,1),(false,1,2)],65,false,false,true,(3,1)⟩,
+    ⟨759971099375,[(false,0,1),(false,0,2)],125,true,true,false,(1,1)⟩,
+    ⟨-985317361851,[(true,3,1)],7,false,true,true,(4,1)⟩,
+    ⟨504083766963,[(false,3,0)],12,false,true,true,(4,1)⟩,
+    ⟨796501153867,[(true,3,0)],13,false,true,true,(4,1)⟩]
+  data s := stored (if s < 40 then
+      (if s < 20 then
+        (if s < 10 then
+          (if s < 5 then
+            (if s < 2 then
+              (if s < 1 then
+                0x103a8485e02dc001 else
+                0x100eabb77bd663700b0f1ceb2ef13020c9b179287063) else
+              (if s < 3 then
+                0x1030ac96676ad6d005f43bc1f5a48ffff1ee480ce3d01c1ab4e191f3900763f49bf8b25002ccdbebca318ff393c00309f1501e1b5579f220cffa92d9ccf2a0900a414eb18e804a else
+                (if s < 4 then
+                  0x100b0f1ceb2ef1300eabb77bd6607020c9b179287023 else
+                  0x1007a341cae256d004e80ba17094900c7a9e26bf93d004ec4f7e88938ffef3b3d6c982501187051d7df18ffea2dcee38e150065999289850d017cd5ed959a08ffa92d9ccf2a04a))) else
+            (if s < 7 then
+              (if s < 6 then
+                0x1025da1cdedfc730032f37bda8c6f0010c30208514aff393c00309f4300ce52d033703eff393c00309f3b0087040c52f32700ffb6c69b781f00141433803c1b004ec4f7e88917014328fe49860f0172e65630960ac else
+                0xfde24b6d22996cffd0acfbf19948fdfd8a3db0c43d00141433803c39002ff8965ff9250052ed51b89718ff5b6c7a02da14ffa0cc99b0460d0065999289850901e1b5579f2204a) else
+              (if s < 8 then
+                0xff477b7d724372fe209bd302316eff822c41da904f01281ac2087d42fe234a58e4fb3f003d5f4a4b173b00554e8a5fba2affeb6ece93a72700070da3886c1f0014acebee4e1b00b7ff723b5b16fe0c0aa195d80f014328fe49860ad else
+                (if s < 9 then
+                  0x1011445c5899a78ff6f287a295b74fdc2b7c9061870ff7ab971883554fff88d2fada55100095031b5f64d01383591c84944fe42cc4cd46c4100a3ae557e5431004e5fcb1e9a2d00c0d2a605342900223079d23b20ffb0be0a2b5a1d00a999ab79e210e else
+                  0x1015ba948df983700eabb77bd661300b0f1ceb2ef0700b0f1ceb2ef024)))) else
+          (if s < 15 then
+            (if s < 12 then
+              (if s < 11 then
+                0xffcade718ca96d0093696f77d449017dd9c2b1d33cffa8adf7ba6e2500b0f1ceb2ef18ff5b6c7a02da0cffea2dcee38e08ff393c00309f048 else
+                0x1025da1cdedfc7f01055abc4d7572ffdcee6aae936eff3bea8613695b00b9444a47b64f00ac225661354b01ce496b60ed43009ba4ff35a73effa92d9ccf2a3b0167879317db2b002a1f38d9d927002a1f38d9d91b0172e65630961700b7ff723b5b0f004ec4f7e8890af) else
+              (if s < 13 then
+                0xffff250df8d66d004e6703cd7c48ffeb6ece93a73d0120f884774b39004e6703cd7c2500eabb77bd661900b0f1ceb2ef150052ed51b8970d01187051d7df09002ccdbebca304a else
+                (if s < 14 then
+                  0x100b0fbf164c172ff933baacee36eff769b4a7bb65b01c5027fed024efee1e9f7eb0d4affd527397ccf4300f2131ea6013efed103ef62573b009ce7bde4852affd2cd30944727002a1f38d9d91f01b6220f19901b002a1f38d9d9170014acebee4e0f00141433803c0af else
+                  0x1025da1cdedfc8500511589b0467900a5745498fa750028ce18debe70ffc54f3b97b35d009d2bfbb6055501ef0f93feb551004ec4f7e8894d00e647c00efe44ffeb6ece93a7410078863ca7553101432611daab2d002a1f38d9d92900b0f1ceb2ef210172e65630961cffb0be0a2b5a110))) else
+            (if s < 17 then
+              (if s < 16 then
+                0xfe352d046e8a7f009d45b1ff9272ff10b3a8bba76eff843a92e1985afeac7bd764514efe8f31b80fee4b0026e9284353430029ce71fbb13f00b530d247073b004e80ba17092b000ed64599dc26ff1fe87c2bf01f002a1f38d9d91b00070da3886c0f00ffb6c69b780af else
+                0xfe352d046e8a80ff31c92fde4478fe658e6deb5874fefca7a16aed7100223079d23b60ffeb6ece93a75d00c03712199e54fd4c0d253db850ff7e299216a64cffeb6ece93a74501a00a3c840e40fff88d2fada530ffdd443c6da82cffa13b27681328fe352d046e8a2100b0f1ceb2ef1d00223079d23b111) else
+              (if s < 18 then
+                0x1025da1cdedfc8afe352d046e8a82ff33c53e0d147b0068150a4de377004de3dc695767002bb362971c62ffdc716cc2765f00c8dc0e0fe556fe4e0018e7c753012e97ccdd2d46ffe4b70cc00333011906d900d22effa8135a9f2022d else
+                (if s < 19 then
+                  0x100d93223c9966d000ec00e917248ff41648672f63d002d6445e5963900f09081d6c225004e6703cd7c18ffa8adf7ba6e15002ff8965ff90cffef3b3d6c980900763f49bf8b04a else
+                  0xff33c53e0d147f01ef1fa59c3272ffeb6ece93a76f0139227b8ae25affe83e58b1944f00da47082f9c4300a4b318db5d3f008be00462203b000ec00e91722b000ed64599dc1effd2cd3094471b002a1f38d9d916ffeb6ece93a70f0087040c52f30ae))))) else
+        (if s < 30 then
+          (if s < 25 then
+            (if s < 22 then
+              (if s < 21 then
+                0x1011445c5899a9100511589b04684ff31c92fde4481044e87381d2a790108f74c833d7500031db5a3bb70ff2c526dbab9610172e65630965d0129cd86be82550005b2db303751000d25ab82924d007c293dce1f44ffc0ea68efdf4100d9def3c07131003744e45c6b2d01d44a7366da28ffa13b27681321002a1f38d9d91d00c0d2a60534113 else
+                0x10068150a4de37f0071f80b82dd6effa8adf7ba6e5affd11c0ccc474aff393c00309f42fe8f31b80fee3efee1e9f7eb0d3b00eabb77bd662b000ec00e917227004e80ba17091f009ce7bde4851b0167879317db1700554e8a5fba0ed) else
+              (if s < 23 then
+                0xff6f287a295b9100a5745498fa84fe658e6deb58810108f74c833d7901a1a6ac21b474ff3d09eac56b71008bf69f257961004e6703cd7c5d00aa271fb0a454fffecdec33a951005ba665999b4d009d2bfbb60544ff7e299216a641005433954740310024d0be8c1a2d003744e45c6b28ffdd443c6da82101432611daab1d004e5fcb1e9a113 else
+                (if s < 24 then
+                  0x1025da1cdedfc96ff477b7d72439301055abc4d758b00b0fbf164c187009d45b1ff928301ef1fa59c327affa8adf7ba6e6700a6ab943daa630090831f5fbc56ffa8adf7ba6e470064772a176e330172e65630962f011906d900d222d else
+                  0xfdc2b7c90618910028ce18debe84fefca7a16aed8100031db5a3bb78ff3d09eac56b74fdbc5d406edc70fe2dba341c2f610068150a4de35d00543395474054fffe400adddc50fef9d12401414d004ec4f7e88944ff2b71523b8740ffbb29fb37de310054339547402d00d9def3c07128fff88d2fada5210078863ca7551d00a3ae557e54113))) else
+            (if s < 27 then
+              (if s < 26 then
+                0x10032f37bda8c96fe209bd3023192ffdcee6aae938aff933baacee386ff10b3a8bba782ffeb6ece93a77b0071f80b82dd7701393c31d46f66feebc2c8d37663009ce7bde4855efecd9c92f12c53004e6703cd7c46fe352d046e8a330064772a176e2effe4b70cc00322f else
+                0x1030ac96676ad9d007a341cae2598fde24b6d229994ffcade718ca98cffff250df8d68900d93223c9967d01dafb607e7968fd68f2427b9e64ffb3855b647f590059569bc47434a) else
+              (if s < 28 then
+                0x10161e39d65de37015ba948df981300eabb77bd66023 else
+                (if s < 29 then
+                  0x101dafb607e796d011906d900d24900b0f1ceb2ef3d025da1cdedfc39002d6445e596250120f884774b1900141433803c0d004ec4f7e8890901c1ab4e191f049 else
+                  0x1004de3dc69577effa8adf7ba6e7301393c31d46f6f00db11078cc85affd1ec1515154f009d45b1ff924b00db11078cc842fee1e9f7eb0d2b008be00462202700b530d247071efed103ef62571affa92d9ccf2a17003d5f4a4b170eff393c00309f0ae)))) else
+          (if s < 35 then
+            (if s < 32 then
+              (if s < 31 then
+                0xfd68f2427b9e6cffe4b70cc00348fe352d046e8a3d00b0f1ceb2ef38ff41648672f624ffeb6ece93a719017dd9c2b1d314fdfd8a3db0c40d00c7a9e26bf908ffff1ee480ce04a else
+                0x1002bb362971c7f00a6ab943daa72feebc2c8d3766f002a1f38d9d95affebc4b0486f4f01b64c8b00644b002a1f38d9d9430092ced25c863efe8f31b80fee2b00a4b318db5d270029ce71fbb11f00f2131ea6011b009ba4ff35a716fe234a58e4fb0f00ce52d033700af) else
+              (if s < 33 then
+                0x100223079d23b80ff2c526dbab979008bf69f257974fe2dba341c2f7100b0f1ceb2ef5cff16803c9e4754fefca7a16aed50ff31c92fde444cfe352d046e8a40ff2b71523b8730ff7e299216a62cffc0ea68efdf2901a00a3c840e20ffeb6ece93a71cfe42cc4cd46c10f else
+                (if s < 34 then
+                  0xffdc716cc2767f009ce7bde4856f00db11078cc85afff27c721c134f00b0fbf164c14b00543e71b3b243002a1f38d9d93f00db11078cc83aff393c00309f2b00da47082f9c270026e92843531effd527397ccf1b01ce496b60ed1701281ac2087d0eff393c00309f0af else
+                  0xffc54f3b97b384ffeb6ece93a7810172e656309679004e6703cd7c750068150a4de37100b0f1ceb2ef6100677e8324f0550066a3911dc6510180855c25c24d025da1cdedfc45004ec4f7e88931009d2bfbb6052d007c293dce1f28ffeb6ece93a72100e647c00efe1d01383591c849110))) else
+            (if s < 37 then
+              (if s < 36 then
+                0xff3bea8613698aff769b4a7bb686ff843a92e198830139227b8ae27affa8adf7ba6e7700db11078cc867002a1f38d9d96300db11078cc85f0013b63f652f56ffb64d40205053004e6703cd7c32ffa8adf7ba6e2f012e97ccdd2d22d else
+                0xffb3855b647f6d0173545be92048ffe4b70cc0033d011906d900d239000ec00e917225004e6703cd7c190093696f77d414ffd0acfbf1990d004e80ba170909005f43bc1f5a04a) else
+              (if s < 38 then
+                0x100c8dc0e0fe57f0090831f5fbc730013b63f652f5b019eb523e8de4f025da1cdedfc4b00b0fbf164c14301b64c8b00643f009d45b1ff923affd11c0ccc472afe8f31b80fee1efee1e9f7eb0d1b00ac22566135170010c30208510ad else
+                (if s < 39 then
+                  0xff7ab971883591009d2bfbb6058500c03712199e810129cd86be827900aa271fb0a47500543395474070ff16803c9e476100677e8324f05d01a1a6ac21b4550041ce1fe9ed51002e525038944d0180855c25c244ff31c92fde4440fef9d124014131005ba665999b2d000d25ab829228ff7e299216a621004ec4f7e8891d00095031b5f6113 else
+                  0xfe4e0018e7c77efecd9c92f12c6effb64d4020505afe0c0aa195d84f019eb523e8de4afff27c721c1342ffebc4b0486f3effd1ec1515153affe83e58b19426feac7bd764511f01c5027fed021b00b9444a47b616ff822c41da900ed)))))) else
+      (if s < 60 then
+        (if s < 50 then
+          (if s < 45 then
+            (if s < 42 then
+              (if s < 41 then
+                0xfff88d2fada59101ef0f93feb584fd4c0d253db8810005b2db303778fffecdec33a974fffe400adddc70fefca7a16aed610066a3911dc65d0041ce1fe9ed5502890c4b07b6510041ce1fe9ed4d0066a3911dc644fefca7a16aed40fffe400adddc30fffecdec33a92d0005b2db303728fd4c0d253db82101ef0f93feb51cfff88d2fada5113 else
+                0xff822c41da909300b9444a47b68b01c5027fed0286feac7bd7645182ffe83e58b1947affd1ec15151566ffebc4b0486f62fff27c721c135f019eb523e8de56fe0c0aa195d852ffb64d40205046fecd9c92f12c32fe4e0018e7c722d) else
+              (if s < 43 then
+                0x100095031b5f691004ec4f7e88984ff7e299216a681000d25ab829279005ba665999b74fef9d124014170ff31c92fde44610180855c25c25d002e52503894550041ce1fe9ed5101a1a6ac21b44d00677e8324f044ff16803c9e47410054339547403100aa271fb0a42d0129cd86be822900c03712199e21009d2bfbb6051cff7ab9718835113 else
+                (if s < 44 then
+                  0x10010c30208519700ac225661358afee1e9f7eb0d86fe8f31b80fee82ffd11c0ccc4777009d45b1ff926701b64c8b00646300b0fbf164c15f025da1cdedfc57019eb523e8de530013b63f652f470090831f5fbc2f00c8dc0e0fe522d else
+                  0x1005f43bc1f5a9d004e80ba170998ffd0acfbf199950093696f77d48d004e6703cd7c89000ec00e91727d011906d900d268ffe4b70cc003650173545be92058ffb3855b647f34a))) else
+            (if s < 47 then
+              (if s < 46 then
+                0x1012e97ccdd2d7effa8adf7ba6e73004e6703cd7c6effb64d4020504f0013b63f652f4b00db11078cc843002a1f38d9d93f00db11078cc83affa8adf7ba6e2b0139227b8ae226ff843a92e1981eff769b4a7bb61aff3bea86136916d else
+                0x101383591c8499100e647c00efe84ffeb6ece93a781007c293dce1f79009d2bfbb60575004ec4f7e88971025da1cdedfc5d0180855c25c2550066a3911dc65100677e8324f04d00b0f1ceb2ef410068150a4de331004e6703cd7c2d0172e656309628ffeb6ece93a720ffc54f3b97b31d0) else
+              (if s < 48 then
+                0xff393c00309f9701281ac2087d9301ce496b60ed8affd527397ccf870026e92843538300da47082f9c7aff393c00309f7700db11078cc867002a1f38d9d96300543e71b3b25f00b0fbf164c156fff27c721c135300db11078cc847009ce7bde48532ffdc716cc27622f else
+                (if s < 49 then
+                  0xfe42cc4cd46c90ffeb6ece93a78501a00a3c840e80ffc0ea68efdf78ff7e299216a674ff2b71523b8770fe352d046e8a60ff31c92fde4454fefca7a16aed50ff16803c9e474d00b0f1ceb2ef44fe2dba341c2f31008bf69f25792cff2c526dbab92900223079d23b20f else
+                  0x100ce52d0337096fe234a58e4fb93009ba4ff35a78b00f2131ea601870029ce71fbb18300a4b318db5d7afe8f31b80fee770092ced25c8663002a1f38d9d95f01b64c8b006456ffebc4b0486f53002a1f38d9d946feebc2c8d3763300a6ab943daa2f002bb362971c22f)))) else
+          (if s < 55 then
+            (if s < 52 then
+              (if s < 51 then
+                0xffff1ee480ce9d00c7a9e26bf998fdfd8a3db0c495017dd9c2b1d38cffeb6ece93a788ff41648672f67d00b0f1ceb2ef68fe352d046e8a64ffe4b70cc00358fd68f2427b9e34a else
+                0xff393c00309f97003d5f4a4b1792ffa92d9ccf2a8afed103ef62578700b530d2470783008be00462207afee1e9f7eb0d7700db11078cc85f009d45b1ff9256ffd1ec1515155300db11078cc84701393c31d46f32ffa8adf7ba6e2f004de3dc695722e) else
+              (if s < 53 then
+                0x101c1ab4e191f9d004ec4f7e8899900141433803c950120f884774b89002d6445e5967d025da1cdedfc6900b0f1ceb2ef65011906d900d25901dafb607e79349 else
+                (if s < 54 then
+                  0x100eabb77bd669f015ba948df988f0161e39d65de6a3 else
+                  0x10059569bc4746cffb3855b647f48fd68f2427b9e3d01dafb607e793900d93223c99624ffff250df8d618ffcade718ca914fde24b6d22990d007a341cae2509030ac96676ad04a))) else
+            (if s < 57 then
+              (if s < 56 then
+                0xffe4b70cc0037f0064772a176e72fe352d046e8a6f004e6703cd7c5afecd9c92f12c4f009ce7bde48542feebc2c8d3763f01393c31d46f3b0071f80b82dd2affeb6ece93a726ff10b3a8bba71eff933baacee31affdcee6aae9316fe209bd302310f0032f37bda8c0af else
+                0x100a3ae557e54910078863ca75584fff88d2fada58100d9def3c0717900543395474074ffbb29fb37de70ff2b71523b8761004ec4f7e8895cfef9d124014154fffe400adddc510054339547404d0068150a4de344fe2dba341c2f40fdbc5d406edc30ff3d09eac56b2d00031db5a3bb28fefca7a16aed210028ce18debe1cfdc2b7c90618113) else
+              (if s < 58 then
+                0x1011906d900d27f0172e6563096730064772a176e6effa8adf7ba6e5b0090831f5fbc4b00a6ab943daa3effa8adf7ba6e3b01ef1fa59c3227009d45b1ff921f00b0fbf164c11b01055abc4d7516ff477b7d72430f025da1cdedfc0ad else
+                (if s < 59 then
+                  0x1004e5fcb1e9a9101432611daab84ffdd443c6da881003744e45c6b790024d0be8c1a7500543395474070ff7e299216a661009d2bfbb6055d005ba665999b54fffecdec33a95100aa271fb0a44d004e6703cd7c45008bf69f257940ff3d09eac56b3101a1a6ac21b42d0108f74c833d28fe658e6deb582100a5745498fa1cff6f287a295b113 else
+                  0x100554e8a5fba930167879317db8b009ce7bde48587004e80ba170983000ec00e91727b00eabb77bd6676fee1e9f7eb0d66fe8f31b80fee62ff393c00309f5effd11c0ccc4756ffa8adf7ba6e470071f80b82dd330068150a4de322d))))) else
+        (if s < 70 then
+          (if s < 65 then
+            (if s < 62 then
+              (if s < 61 then
+                0x100c0d2a6053491002a1f38d9d984ffa13b2768138101d44a7366da79003744e45c6b7500d9def3c07170ffc0ea68efdf61007c293dce1f5d000d25ab8292550005b2db3037510129cd86be824d0172e656309644ff2c526dbab94100031db5a3bb310108f74c833d2d044e87381d2a28ff31c92fde442100511589b0461d011445c5899a113 else
+                0x10087040c52f396ffeb6ece93a793002a1f38d9d98affd2cd30944787000ed64599dc83000ec00e917277008be00462206700a4b318db5d6300da47082f9c5effe83e58b194530139227b8ae246ffeb6ece93a73301ef1fa59c322eff33c53e0d1422e) else
+              (if s < 63 then
+                0x100763f49bf8b9cffef3b3d6c9899002ff8965ff994ffa8adf7ba6e8d004e6703cd7c8900f09081d6c27d002d6445e59668ff41648672f665000ec00e91725900d93223c99634a else
+                (if s < 64 then
+                  0xffa8135a9f207f011906d900d272ffe4b70cc0036f012e97ccdd2d5afe4e0018e7c74f00c8dc0e0fe54affdc716cc27643002bb362971c3f004de3dc69573b0068150a4de32aff33c53e0d1426fe352d046e8a1f025da1cdedfc16d else
+                  0x100223079d23b9100b0f1ceb2ef84fe352d046e8a80ffa13b27681378ffdd443c6da874fff88d2fada57101a00a3c840e60ffeb6ece93a75cff7e299216a654fd4c0d253db85100c03712199e4cffeb6ece93a74500223079d23b40fefca7a16aed30fe658e6deb582cff31c92fde4428fe352d046e8a211))) else
+            (if s < 67 then
+              (if s < 66 then
+                0x100ffb6c69b789700070da3886c93002a1f38d9d986ff1fe87c2bf083000ed64599dc7b004e80ba17097700b530d24707670029ce71fbb1630026e92843535efe8f31b80fee56feac7bd7645152ff843a92e19846ff10b3a8bba733009d45b1ff922efe352d046e8a22f else
+                0xffb0be0a2b5a910172e65630968500b0f1ceb2ef81002a1f38d9d97901432611daab750078863ca75570ffeb6ece93a76100e647c00efe5d004ec4f7e8895501ef0f93feb551009d2bfbb6054cffc54f3b97b3450028ce18debe3100a5745498fa2d00511589b04629025da1cdedfc1d0) else
+              (if s < 68 then
+                0x100141433803c970014acebee4e93002a1f38d9d98b01b6220f199087002a1f38d9d982ffd2cd3094477b009ce7bde48576fed103ef62576700f2131ea60162ffd527397ccf5efee1e9f7eb0d5701c5027fed0252ff769b4a7bb646ff933baacee33300b0fbf164c12ef else
+                (if s < 69 then
+                  0x1002ccdbebca39d01187051d7df990052ed51b8979500b0f1ceb2ef8d00eabb77bd6689004e6703cd7c7d0120f884774b68ffeb6ece93a765004e6703cd7c58ffff250df8d634a else
+                  0x1004ec4f7e8899700b7ff723b5b930172e65630968b002a1f38d9d987002a1f38d9d97b0167879317db76ffa92d9ccf2a67009ba4ff35a76301ce496b60ed5f00ac225661355700b9444a47b652ff3bea86136946ffdcee6aae933301055abc4d752f025da1cdedfc22f)))) else
+          (if s < 75 then
+            (if s < 72 then
+              (if s < 71 then
+                0xff393c00309f9cffea2dcee38e98ff5b6c7a02da9500b0f1ceb2ef88ffa8adf7ba6e7d017dd9c2b1d3650093696f77d458ffcade718ca9348 else
+                0x100b0f1ceb2ef9f00b0f1ceb2ef9b00eabb77bd668f015ba948df986a4) else
+              (if s < 73 then
+                0x100a999ab79e290ffb0be0a2b5a8500223079d23b8100c0d2a6053479004e5fcb1e9a7500a3ae557e5470fe42cc4cd46c6101383591c8495d00095031b5f654fff88d2fada550ff7ab97188354cfdc2b7c9061830ff6f287a295b2d011445c5899a28e else
+                (if s < 74 then
+                  0x1014328fe498696fe0c0aa195d89300b7ff723b5b8b0014acebee4e8700070da3886c82ffeb6ece93a77b00554e8a5fba77003d5f4a4b1766fe234a58e4fb6301281ac2087d5eff822c41da9052fe209bd3023132ff477b7d72432ed else
+                  0x101e1b5579f229d00659992898598ffa0cc99b04694ff5b6c7a02da8d0052ed51b89789002ff8965ff97d00141433803c68fdfd8a3db0c464ffd0acfbf19958fde24b6d229934a))) else
+            (if s < 78 then
+              (if s < 76 then
+                0x10172e656309697014328fe498693004ec4f7e8898b00141433803c8700ffb6c69b78830087040c52f37aff393c00309f6700ce52d0337062ff393c00309f5f0010c3020851570032f37bda8c33025da1cdedfc2ec else
+                (if s < 77 then
+                  0xffa92d9ccf2a9d017cd5ed959a9900659992898594ffea2dcee38e8d01187051d7df88ffef3b3d6c987d004ec4f7e8896900c7a9e26bf965004e80ba170959007a341cae2534a else
+                  0x1020c9b1792879f00eabb77bd669b00b0f1ceb2ef8e3)) else
+              (if s < 79 then
+                0x100a414eb18e89cffa92d9ccf2a9901e1b5579f2294ff393c00309f8d002ccdbebca38900763f49bf8b7d01c1ab4e191f68ffff1ee480ce65005f43bc1f5a59030ac96676ad34a else
+                (if s < 80 then
+                  0x1020c9b1792879b00b0f1ceb2ef8f00eabb77bd666a3 else
+                  0x103a8485e02dca01)))))))
+
+theorem tail2_valid : tail2.valid = true := by decide +kernel
+
+def tail3 : Block where
+  ops := [
+    ⟨-188790743364,[(false,3,1),(false,1,0),(true,1,2)],18,true,true,false,(3,1)⟩,
+    ⟨-314618908573,[(false,1,3),(true,1,2),(false,0,1)],19,true,false,false,(3,1)⟩,
+    ⟨-37091406523,[(false,3,1),(false,1,2),(true,1,0)],22,false,false,true,(3,1)⟩,
+    ⟨-222800870933,[(false,1,2),(true,1,3),(false,0,1)],23,false,false,false,(3,1)⟩,
+    ⟨-124293648481,[(true,0,1),(false,1,3),(true,1,2)],38,true,false,false,(3,1)⟩,
+    ⟨187746312620,[(false,1,0),(true,1,2),(true,3,1)],39,true,true,false,(3,1)⟩,
+    ⟨-23988527146,[(true,0,1),(false,1,2),(true,1,3)],42,false,false,false,(3,1)⟩,
+    ⟨352474002894,[(false,1,2),(true,1,0),(true,3,1)],43,false,false,true,(3,1)⟩,
+    ⟨-42760256135,[(false,2,1),(false,1,3),(true,1,0)],66,true,false,true,(3,1)⟩,
+    ⟨72940593025,[(false,1,0),(true,1,3),(true,2,1)],87,true,true,true,(3,1)⟩,
+    ⟨263993317352,[(false,1,2),(false,1,0),(true,1,2)],24,true,true,false,(3,1)⟩,
+    ⟨70668845258,[(false,1,2),(true,1,0),(false,1,0)],25,false,false,true,(3,1)⟩,
+    ⟨187704083981,[(false,1,0),(true,1,2),(false,1,2)],25,true,true,false,(3,1)⟩,
+    ⟨227181101820,[(false,3,1),(false,1,0),(true,1,3)],64,true,true,true,(3,1)⟩,
+    ⟨-281309235219,[(false,0,1),(false,0,3)],125,false,true,false,(3,0)⟩,
+    ⟨-670495696838,[(false,1,2),(false,1,0)],126,true,true,false,(3,1)⟩,
+    ⟨-4312675751357,[(false,2,1)],2,false,true,true,(4,1)⟩,
+    ⟨-1566215315780,[(true,2,1)],3,false,true,true,(4,1)⟩]
+  data s := stored (if s < 40 then
+      (if s < 20 then
+        (if s < 10 then
+          (if s < 5 then
+            (if s < 2 then
+              (if s < 1 then
+                0xf66c88ff74d4001 else
+                0xffbe80a9b7ed36ff63e357983a12ff226401502706f827c0fcd486024) else
+              (if s < 3 then
+                0xffea17ed4a2a6cff82df48f24e4900b2acb05a763cfff60b4a457938ff3cc60df4c925004e320e5c32190007d15f0e0f1500211f695a570cfffddca9538808f8237a4f7b9604a else
+                (if s < 4 then
+                  0xffbe80a9b7ed36f78ba4546cc012ff2264015027023 else
+                  0x1002af056c8756cfff365b63ae93cffb48bf3fd66390045489965f724ffa15a91f02218f79375b37acf1500725c46dae40cfffddca95388048))) else
+            (if s < 7 then
+              (if s < 6 then
+                0x10052111675ce7eff6d16800be76effd40b31debc5b00261c48548a4eff82df48f24e4aff89e909a3ee43002313bb6ef13efff75d2e0d453aff237242b01626ffbc73e9544b1f00432f1d6bd11af82e40781ac9170068662f873a0ed else
+                0xfffa6c999fe36d0034e50c82fc3d000706e364fa38f57520624c7224fd6423d01560190085583dca5214fe0b652373400d00725c46dae40900211f695a57049) else
+              (if s < 8 then
+                0xffcf7c42d76e7300261c48548a5b00261c48548a4b0034e50c82fc430045e0a5a27d3f001981fe8f733affbb4dedfff32af54e6d9291fe27003d773a57e81efdbb8e667d191affa15a91f02216fd26ac95bd780f0068662f873a0ad else
+                (if s < 9 then
+                  0x1004c3890a91490ffd40b31debc8500261c48548a80ffad4360d5e0790009bbec1fb674ff9ceeb48027710052111675ce60ffdd79b18f7554ffdd79b18f7550ff6058fa81c34d0010fb991f8145002bb68d61ac41002ecf6ba36131002170672da02cf493503c6fb42900576a9667b920fd635c37e3061cfdf778f4cbec112 else
+                  0xff7d01536fda12f78ba4546cc006ff63e357983a023)))) else
+          (if s < 15 then
+            (if s < 12 then
+              (if s < 11 then
+                0x1003486e447dd6cff753fea285049007dc7a3d77a3cffb67e7b552c24ff22233c34f0190085583dca520cf79375b37acf090007d15f0e0f048 else
+                0xfff365b63ae97effc22b52c76473000858c72cc65b001200ae24684efff75d2e0d454b000706e364fa42ffec16948af23effed687852be3aff4077911aef2b003d773a57e826fff365b63ae91f004deb6b58b21affa15a91f0220ef82e40781ac90ae) else
+              (if s < 13 then
+                0x10010fb991f816cffbe80a9b7ed490010fb991f8138fd266bd0a24124f54e6d9291fe18ff22233c34f014fd6423d015600cffa15a91f02209004e320e5c32049 else
+                (if s < 14 then
+                  0x10086f622f8ca7f000706e364fa72ffe275cdd20f6eff9f7391cabd5b001981fe8f734eff40a84a14514affcb685fec0143002a1a9ed3eb3effc2c58df9463b003c283a06d72afd4697198bd02700d4e18e517c1ef509732a7ff01b004deb6b58b216fdbb8e667d190f00432f1d6bd10b0 else
+                  0xffd40b31debc90ff928bdb96a980fff40b1e8f2078ffaf2f8df18a74ffb71ab74e5b710010fb991f815cff979b796d0554ffb63671568450ffd91acfb5184d0021f7323f0245004c3ac8cd9430ff508a1fe1ac2cfd47335584ff28ff8f97609e4720f54e6d9291fe1cfd635c37e306110))) else
+            (if s < 17 then
+              (if s < 16 then
+                0xfff365b63ae97efff60b4a457973002313bb6ef15b0034e50c82fc4f002313bb6ef14afff60b4a45793f002313bb6ef13af88a46444b1e2affa15a91f022270069ca1905f81f00d4e18e517c1afff365b63ae917003d773a57e80effbc73e9544b0ae else
+                0x100261c48548a90ff928bdb96a984ffc5d28c0bd778fff1c75a2d1b74ffd43d27ff2a7100cfd8ba4d4861002f4f38a2d25500ad16dc7a4c50ffa48f22cb224d00a97e31392641005cef73966e30f79682b18d602cffed51a6971028ff8f97609e471d00576a9667b910f) else
+              (if s < 18 then
+                0x10052111675ce96fff365b63ae98b0086f622f8ca86fff365b63ae983001e311ef7b9770021c1d7a72566fff60b4a457963000706e364fa5f002bb68d61ac56ffdd1ba1a16c53003cb226812d46ff63e357983a32f757c45ceeab2ed else
+                (if s < 19 then
+                  0x10011a285e9496cffb6bf40706349007dc7a3d77a3cffdd1ba1a16c38fc10aadfd7aa24fd266bd0a24118ffb67e7b552c14f57520624c720d0045489965f708ff3cc60df4c904a else
+                  0xffdd1ba1a16c72ff928bdb96a95affd40b31debc4affdd1ba1a16c3effd40b31debc3affa0f3f32e5d2afd26ac95bd7826ffa15a91f0221efd4697198bd01b003d773a57e816f54e6d9291fe0eff237242b0160ac))))) else
+        (if s < 30 then
+          (if s < 25 then
+            (if s < 22 then
+              (if s < 21 then
+                0xffad4360d5e090fff40b1e8f2084ffc5d28c0bd780ff6c6ce2ad0878ffd91acfb51874ff9eed5bc0ef71002f4f38a2d260ffe30f856f9f5cffaf2f8df18a54ffc08936ff1450ffe30f856f9f4cffb63671568444fffa6a2c1fd640ff31417cb3a531002086bfc7872cfd67ba154c8628ffed51a6971020fd47335584ff1cf493503c6fb4113 else
+                0x1001e311ef7b97effe275cdd20f6eff494b1c070c5b00261c48548a4eff399e8962b14affcb685fec0143002313bb6ef13effae1c6e7da83affa0f3f32e5d26f88a46444b1e1f003c283a06d71aff4077911aef16ffbb4dedfff30ed) else
+              (if s < 23 then
+                0x10009bbec1fb690ffaf2f8df18a84fff1c75a2d1b80ffd91acfb51878fff1c75a2d1b70ffa48f22cb2260ffa1902f278c5cff6058fa81c350ffd91acfb51844ffb1296c903941003fc369a39c31002086bfc78728f79682b18d6020ff508a1fe1ac1d002170672da010f else
+                (if s < 24 then
+                  0xffcf7c42d76e92ffc22b52c7648b000706e364fa86fff60b4a457982ffdd1ba1a16c7aff753fea285066ff4eff51743956ffb6bf40706346ff3003601a2532f757c45ceeab22a else
+                  0xff9ceeb4802790ffb71ab74e5b84ffd43d27ff2a80ff9eed5bc0ef78fff1c75a2d1b74ffa87a4ffe54710081604f18a060ffaf2f8df18a5cfffa6a2c1fd654ffd7e3ddaf4b50ffb1296c90394cffd91acfb51845002620b9818240f94b69fd075a31003fc369a39c2cff31417cb3a529005cef73966e21004c3ac8cd941d002ecf6ba361113))) else
+            (if s < 27 then
+              (if s < 26 then
+                0xff6d16800be796ffe275cdd20f86ffe275cdd20f770086f622f8ca670001051504e762fff365b63ae95f0052111675ce570052111675ce46f827c0fcd48632ff3003601a252eff63e357983a22b else
+                0xffea17ed4a2a9d002af056c87598fffa6c999fe395003486e447dd8d0010fb991f81890011a285e9497cffcc200881eb68ffcc200881eb58f687c7bd08d0349) else
+              (if s < 28 then
+                0xf6ef87ac04fa36ffbe80a9b7ed06ffbe80a9b7ed023 else
+                (if s < 29 then
+                  0xffcc200881eb6cff3003601a2548ff22640150273cf827c0fcd48638ffdd1ba1a16c250010fb991f8119000706e364fa0cffb48bf3fd6608fff60b4a4579049 else
+                  0x10021c1d7a7257eff753fea2850730086f622f8ca6effdd82cbf6f95b004ba11130044f00067f7b46434affdd82cbf6f94300976a53f9943ef848a95ed61a3affae1c6e7da82affd40b31debc27002313bb6ef11effc2c58df9461affed687852be17001981fe8f730efff75d2e0d450b0)))) else
+          (if s < 35 then
+            (if s < 32 then
+              (if s < 31 then
+                0xf78ba4546cc048ff226401502739007dc7a3d77a25007dc7a3d77a150034e50c82fc0cfff365b63ae90900b2acb05a76047 else
+                0xfff60b4a45797f0001051504e76f009ffc81ce805affa15a91f0224ef7b054eeaabc4b00725c46dae442ffe6cb6c75d23f00976a53f9943b002313bb6ef12affdd1ba1a16c26fff60b4a45791f002a1a9ed3eb1affec16948af2170045e0a5a27d0f002313bb6ef10af) else
+              (if s < 33 then
+                0x10052111675ce9100cfd8ba4d4881002f4f38a2d278ffa48f22cb22750081604f18a070ff63a2927d035cff661ee2c61f55003681aa5a8b50f829fc88026b4cffbe3fe49cb645002620b9818230ffb1296c90392cfffa6a2c1fd62900a97e31392621002bb68d61ac10f else
+                (if s < 34 then
+                  0x1000706e364fa7efff365b63ae96ef52bf05e88f75afd6423d015604f00432f1d6bd14afda19b0a6d484300725c46dae43effdd82cbf6f93affcb685fec012affcb685fec011b000706e364fa170034e50c82fc0eff89e909a3ee0ad else
+                  0x10010fb991f8184ffe30f856f9f78ffa1902f278c74ffaf2f8df18a70ff63a2927d0360f54e6d9291fe5d002086bfc78754fd57ee29894950ff508a1fe1ac4cfd26ac95bd7844ffbe3fe49cb640ffd91acfb51830ffd91acfb5182cffb636715684290021f7323f021d0010fb991f81110))) else
+            (if s < 37 then
+              (if s < 36 then
+                0xffd40b31debc9700261c48548a93000858c72cc68aff9f7391cabd87002313bb6ef182ff928bdb96a97aff494b1c070c76ffdd82cbf6f967009ffc81ce8062f52bf05e88f75f003cafa2258e56fd34d66c959452fd7e14a7c992470052111675ce32ffb6bf4070632f003cb226812d230 else
+                0xffcc200881eb6cf78ba4546cc03cff3003601a2538ffb6bf40706324ffbe80a9b7ed18ff753fea285014ff82df48f24e047) else
+              (if s < 38 then
+                0x1002bb68d61ac7eff4eff517439730052111675ce6f003cafa2258e5aff0da979c9af4f00432f1d6bd142f7b054eeaabc3f00067f7b46433aff399e8962b12affd40b31debc27002313bb6ef11eff40a84a14511afff75d2e0d451700261c48548a0eff82df48f24e0af else
+                (if s < 39 then
+                  0xffdd79b18f7590ff979b796d0585002f4f38a2d280ffaf2f8df18a78fffa6a2c1fd670ff661ee2c61f61002086bfc7875d004db2a1bde150ff508a1fe1ac44f829fc88026b40ffb1296c903930ffe30f856f9f28ffa48f22cb2220ffd91acfb5181cff6058fa81c310f else
+                  0xffdd1ba1a16c7efd34d66c95945af54e6d9291fe4eff0da979c9af4afd6423d0156042ffa15a91f0223f004ba11130043b00261c48548a2b0034e50c82fc1f001981fe8f731b001200ae24681700261c48548a0ac)))))) else
+      (if s < 60 then
+        (if s < 50 then
+          (if s < 45 then
+            (if s < 42 then
+              (if s < 41 then
+                0xffdd79b18f7590ffb6367156848500ad16dc7a4c80ffc08936ff1478ff6058fa81c374ffd7e3ddaf4b71003681aa5a8b60fd57ee2989495d004db2a1bde154f4515e5a4a3251004db2a1bde14cfd57ee29894945003681aa5a8b40ffd7e3ddaf4b30ff6058fa81c32cffc08936ff142900ad16dc7a4c20ffb6367156841cffdd79b18f75113 else
+                0x100261c48548a97001200ae24688b001981fe8f73870034e50c82fc8300261c48548a77004ba111300466ffa15a91f02262fd6423d015605eff0da979c9af56f54e6d9291fe52fd34d66c959446ffdd1ba1a16c22c) else
+              (if s < 43 then
+                0xff6058fa81c390ffd91acfb51884ffa48f22cb2280ffe30f856f9f78ffb1296c903970f829fc88026b60ff508a1fe1ac5d004db2a1bde151002086bfc78744ff661ee2c61f40fffa6a2c1fd630ffaf2f8df18a29002f4f38a2d220ff979b796d051cffdd79b18f7510f else
+                (if s < 44 then
+                  0xff82df48f24e9700261c48548a92fff75d2e0d458aff40a84a145187002313bb6ef182ffd40b31debc7aff399e8962b17700067f7b464366f7b054eeaabc6300432f1d6bd15eff0da979c9af53003cafa2258e470052111675ce32ff4eff5174392f002bb68d61ac22f else
+                  0xff82df48f24e9cff753fea28508cffbe80a9b7ed88ffb6bf4070637cff3003601a2568f78ba4546cc064ffcc200881eb347))) else
+            (if s < 47 then
+              (if s < 46 then
+                0x1003cb226812d7effb6bf407063730052111675ce6efd7e14a7c9925afd34d66c95944f003cafa2258e4af52bf05e88f743009ffc81ce803effdd82cbf6f93aff494b1c070c2aff928bdb96a927002313bb6ef11eff9f7391cabd1b000858c72cc61700261c48548a0effd40b31debc0b0 else
+                0x10010fb991f81910021f7323f0284ffb63671568478ffd91acfb51874ffd91acfb51870ffbe3fe49cb660fd26ac95bd785cff508a1fe1ac54fd57ee29894951002086bfc7874cf54e6d9291fe44ff63a2927d0340ffaf2f8df18a30ffa1902f278c2cffe30f856f9f290010fb991f811d0) else
+              (if s < 48 then
+                0xff89e909a3ee970034e50c82fc93000706e364fa8affcb685fec0186ffcb685fec0176ffdd82cbf6f96700725c46dae462fda19b0a6d485f00432f1d6bd156fd6423d0156052f52bf05e88f746fff365b63ae933000706e364fa22d else
+                (if s < 49 then
+                  0x1002bb68d61ac9100a97e31392680fffa6a2c1fd678ffb1296c903975002620b9818270ffbe3fe49cb65cf829fc88026b55003681aa5a8b50ff661ee2c61f4cff63a2927d03450081604f18a030ffa48f22cb222d002f4f38a2d22900cfd8ba4d48210052111675ce10f else
+                  0x1002313bb6ef1970045e0a5a27d92ffec16948af28b002a1a9ed3eb86fff60b4a457982ffdd1ba1a16c7b002313bb6ef17700976a53f99466ffe6cb6c75d26300725c46dae45ef7b054eeaabc56ffa15a91f02253009ffc81ce80470001051504e732fff60b4a457922f)))) else
+          (if s < 55 then
+            (if s < 52 then
+              (if s < 51 then
+                0x100b2acb05a769cfff365b63ae9990034e50c82fc95007dc7a3d77a8d007dc7a3d77a7cff226401502768f78ba4546cc0587 else
+                0xfff75d2e0d4597001981fe8f7392ffed687852be8affc2c58df94687002313bb6ef182ffd40b31debc7affae1c6e7da876f848a95ed61a6700976a53f99462ffdd82cbf6f95f00067f7b464357004ba111300452ffdd82cbf6f9470086f622f8ca32ff753fea28502f0021c1d7a725230) else
+              (if s < 53 then
+                0xfff60b4a45799cffb48bf3fd6699000706e364fa950010fb991f8188ffdd1ba1a16c7cf827c0fcd48668ff226401502764ff3003601a2558ffcc200881eb349 else
+                (if s < 54 then
+                  0xffbe80a9b7ed9effbe80a9b7ed9af6ef87ac04fa6a3 else
+                  0xf687c7bd08d06cffcc200881eb48ffcc200881eb390011a285e949250010fb991f8119003486e447dd14fffa6c999fe30d002af056c87508ffea17ed4a2a049))) else
+            (if s < 57 then
+              (if s < 56 then
+                0xff63e357983a7eff3003601a2572f827c0fcd4866f0052111675ce5b0052111675ce4afff365b63ae9430001051504e73f0086f622f8ca3affe275cdd20f2affe275cdd20f1aff6d16800be70ab else
+                0x1002ecf6ba36191004c3ac8cd9485005cef73966e80ff31417cb3a579003fc369a39c74f94b69fd075a71002620b9818260ffd91acfb5185cffb1296c903954ffd7e3ddaf4b50fffa6a2c1fd64cffaf2f8df18a450081604f18a040ffa87a4ffe5430fff1c75a2d1b2cff9eed5bc0ef28ffd43d27ff2a20ffb71ab74e5b1cff9ceeb48027113) else
+              (if s < 58 then
+                0xf757c45ceeab7eff3003601a256effb6bf4070635aff4eff5174394aff753fea28503affdd1ba1a16c26fff60b4a45791f000706e364fa1affc22b52c76416ffcf7c42d76e0ea else
+                (if s < 59 then
+                  0x1002170672da090ff508a1fe1ac84f79682b18d6081002086bfc78779003fc369a39c70ffb1296c903960ffd91acfb5185cff6058fa81c350ffa1902f278c44ffa48f22cb2240fff1c75a2d1b30ffd91acfb51828fff1c75a2d1b20ffaf2f8df18a1d0009bbec1fb610f else
+                  0xffbb4dedfff392ff4077911aef8b003c283a06d786f88a46444b1e82ffa0f3f32e5d7affae1c6e7da867002313bb6ef162ffcb685fec015eff399e8962b15700261c48548a52ff494b1c070c46ffe275cdd20f33001e311ef7b922d))))) else
+        (if s < 70 then
+          (if s < 65 then
+            (if s < 62 then
+              (if s < 61 then
+                0xf493503c6fb490fd47335584ff84ffed51a6971080fd67ba154c8679002086bfc78774ff31417cb3a570fffa6a2c1fd660ffb6367156845cffe30f856f9f54ffc08936ff1450ffaf2f8df18a4cffe30f856f9f45002f4f38a2d240ff9eed5bc0ef30ffd91acfb5182cff6c6ce2ad0828ffc5d28c0bd720fff40b1e8f201cffad4360d5e0113 else
+                0xff237242b01696f54e6d9291fe93003d773a57e88afd4697198bd086ffa15a91f02282fd26ac95bd787affa0f3f32e5d76ffd40b31debc66ffdd1ba1a16c62ffd40b31debc56ff928bdb96a946ffdd1ba1a16c2ec) else
+              (if s < 63 then
+                0xff3cc60df4c99d0045489965f798f57520624c7294ffb67e7b552c8cfd266bd0a24188fc10aadfd7aa7cffdd1ba1a16c69007dc7a3d77a64ffb6bf407063590011a285e94934a else
+                (if s < 64 then
+                  0xf757c45ceeab72ff63e357983a6f003cb226812d5affdd1ba1a16c4f002bb68d61ac4b000706e364fa42fff60b4a45793f0021c1d7a7253b001e311ef7b92afff365b63ae91f0086f622f8ca1afff365b63ae9170052111675ce0ad else
+                  0x100576a9667b990ff8f97609e4784ffed51a6971078f79682b18d6075005cef73966e7100a97e31392660ffa48f22cb225500ad16dc7a4c51002f4f38a2d24d00cfd8ba4d4840ffd43d27ff2a30fff1c75a2d1b2cffc5d28c0bd728ff928bdb96a91d00261c48548a10f))) else
+            (if s < 67 then
+              (if s < 66 then
+                0xffbc73e9544b97003d773a57e892fff365b63ae98b00d4e18e517c870069ca1905f882ffa15a91f0227af88a46444b1e77002313bb6ef166fff60b4a457963002313bb6ef1570034e50c82fc53002313bb6ef146fff60b4a45792efff365b63ae922e else
+                0xfd635c37e30690f54e6d9291fe84ff8f97609e4780fd47335584ff78ff508a1fe1ac75004c3ac8cd94710021f7323f025cffd91acfb51854ffb63671568450ff979b796d054d0010fb991f8144ffb71ab74e5b30ffaf2f8df18a2cfff40b1e8f2028ff928bdb96a920ffd40b31debc110) else
+              (if s < 68 then
+                0x100432f1d6bd196fdbb8e667d1993004deb6b58b28af509732a7ff08700d4e18e517c82fd4697198bd07b003c283a06d776ffc2c58df94667002a1a9ed3eb62ffcb685fec015eff40a84a145157001981fe8f7352ff9f7391cabd46ffe275cdd20f33000706e364fa2f0086f622f8ca230 else
+                (if s < 69 then
+                  0x1004e320e5c329cffa15a91f02298fd6423d0156094ff22233c34f08cf54e6d9291fe88fd266bd0a2417d0010fb991f8168ffbe80a9b7ed590010fb991f81349 else
+                  0xf82e40781ac996ffa15a91f02293004deb6b58b286fff365b63ae983003d773a57e87aff4077911aef76ffed687852be66ffec16948af263000706e364fa5efff75d2e0d4557001200ae246853000858c72cc646ffc22b52c7642efff365b63ae922e)))) else
+          (if s < 75 then
+            (if s < 72 then
+              (if s < 71 then
+                0x10007d15f0e0f9cf79375b37acf990085583dca5294ff22233c34f088ffb67e7b552c7d007dc7a3d77a64ff753fea285059003486e447dd348 else
+                0xff63e357983a9ef78ba4546cc09aff7d01536fda8e3) else
+              (if s < 73 then
+                0xfdf778f4cbec90fd635c37e3068500576a9667b980f493503c6fb479002170672da075002ecf6ba36171002bb68d61ac610010fb991f815cff6058fa81c354ffdd79b18f7550ffdd79b18f754d0052111675ce40ff9ceeb48027310009bbec1fb62cffad4360d5e02900261c48548a20ffd40b31debc1d004c3890a914112 else
+                (if s < 74 then
+                  0x10068662f873a96fd26ac95bd7892ffa15a91f0228afdbb8e667d1987003d773a57e882f54e6d9291fe7affbb4dedfff377001981fe8f73670045e0a5a27d630034e50c82fc5f00261c48548a5700261c48548a46ffcf7c42d76e2ed else
+                  0x100211f695a579d00725c46dae498fe0b65237340950085583dca528cfd6423d0156088f57520624c727d000706e364fa690034e50c82fc64fffa6c999fe3349))) else
+            (if s < 78 then
+              (if s < 76 then
+                0x10068662f873a92f82e40781ac98b00432f1d6bd186ffbc73e9544b82ff237242b0167afff75d2e0d4567002313bb6ef162ff89e909a3ee5eff82df48f24e5700261c48548a52ffd40b31debc46ff6d16800be7330052111675ce22d else
+                (if s < 77 then
+                  0xfffddca953889d00725c46dae494f79375b37acf8cffa15a91f022890045489965f77cffb48bf3fd6668fff365b63ae965002af056c875348 else
+                  0xff22640150279ef78ba4546cc08effbe80a9b7ed6a3)) else
+              (if s < 79 then
+                0xf8237a4f7b969cfffddca953889900211f695a57950007d15f0e0f8d004e320e5c3288ff3cc60df4c97cfff60b4a45796900b2acb05a7664ff82df48f24e58ffea17ed4a2a34a else
+                (if s < 80 then
+                  0xf827c0fcd4869eff22640150279aff63e357983a8effbe80a9b7ed6a4 else
+                  0xf66c88ff74d4a01)))))))
+
+theorem tail3_valid : tail3.valid = true := by decide +kernel
+
+def tail4 : Block where
+  ops := [
+    ⟨122953167863,[(false,2,1),(true,2,3),(false,1,0)],37,true,true,false,(2,2)⟩,
+    ⟨188204677796,[(true,1,0),(false,2,1),(true,2,3)],56,true,true,false,(2,2)⟩,
+    ⟨612681040194,[(false,2,1),(false,1,0),(true,1,2)],64,true,true,true,(2,1)⟩,
+    ⟨69447630976,[(false,1,0),(true,1,2),(false,2,1)],65,true,true,true,(2,1)⟩,
+    ⟨154796523420,[(false,1,2),(false,1,2),(true,1,0)],70,true,false,true,(2,1)⟩,
+    ⟨-154796523420,[(false,1,0),(true,1,2),(false,1,0)],71,true,true,true,(2,1)⟩,
+    ⟨161437436580,[(true,0,1),(false,1,2),(true,1,0)],84,true,false,true,(2,1)⟩,
+    ⟨-161437436580,[(false,1,0),(true,1,2),(true,2,1)],85,true,true,true,(2,1)⟩,
+    ⟨161437436580,[(true,1,0),(false,1,0),(true,1,2)],90,true,true,true,(2,1)⟩,
+    ⟨-161437436580,[(false,1,2),(true,1,0),(true,1,2)],91,true,false,true,(2,1)⟩,
+    ⟨-498539363905,[(false,0,1),(false,0,2)],125,false,true,false,(2,0)⟩,
+    ⟨-5904423490503,[(false,1,0)],2,true,true,true,(2,1)⟩,
+    ⟨-7350169678291,[(true,1,0)],3,true,true,true,(2,1)⟩]
+  data s := stored (if s < 40 then
+      (if s < 20 then
+        (if s < 10 then
+          (if s < 5 then
+            (if s < 2 then
+              (if s < 1 then
+                0xf45a6358dbf0001 else
+                0xff8becbd01bf12f4ce769bda31062) else
+              (if s < 3 then
+                0x1002bd1df7aa46d002bd1df7aa448ff9db8339f0125002e0ec621d618ffb7ead100c814e83116e72ce10cf334918530da08f2ec7c5631a2048 else
+                (if s < 4 then
+                  0xff8becbd01bf12f4ce769bda31022 else
+                  0x1002bd1df7aa46d002bd1df7aa44900e00eee068a25004029cb8da518ff8becbd01bf14f3e8ce93bcc00ce8771b64094c08f334918530da048))) else
+            (if s < 7 then
+              (if s < 6 then
+                0xffb7ead100c82aff05be7497af26ff8becbd01bf1eff31bc8896b81af4bc5b966e620effb7ead100c80a6 else
+                0x100487273ee9b6d00487273ee9b4900026df712302500b43d0e8be618ff79d1b795f014f49d0ba248a60cf3e8ce93bcc008e83116e72ce1048) else
+              (if s < 8 then
+                0x1001ca09473f773001ca09473f74eff225f090ba62b00b43d0e8be61f002e0ec621d61b004029cb8da516f4bc5b966e620a7 else
+                (if s < 9 then
+                  0x1001ca09473f779001ca09473f754ff8e86e898543100b43d0e8be62cffb9fb83239528ff31bc8896b820ff79d1b795f01cf3ee181f051a108 else
+                  0xf54289ded87212ff8becbd01bf06ff8becbd01bf023)))) else
+          (if s < 15 then
+            (if s < 12 then
+              (if s < 11 then
+                0xff31bc8896b824f4484853702118ffb7ead100c814ff79d1b795f00cff8becbd01bf08ffb7ead100c8046 else
+                0x1002bd1df7aa473002bd1df7aa44effb7be9c7c632b00b43d0e8be626e8771b64094c1ef3e8ce93bcc01af334918530da17004029cb8da50e8) else
+              (if s < 13 then
+                0xff79d1b795f024f448485370211500b43d0e8be60d004029cb8da509002e0ec621d6045 else
+                (if s < 14 then
+                  0x1002bd1df7aa473002bd1df7aa44eff5d8e68115c2b002e0ec621d626f3e8ce93bcc01ee7a2fd3b513e1af3e8ce93bcc017002e0ec621d60eff31bc8896b80a9 else
+                  0x1002e0ec621d631004029cb8da52d00b43d0e8be628f4484853702120ff79d1b795f0105))) else
+            (if s < 17 then
+              (if s < 16 then
+                0x1002bd1df7aa473001ca09473f76f002bd1df7aa44f001ca09473f74b002bd1df7aa42b005cca60019c26f334918530da1ef3e8ce93bcc01ae8771b64094c1700b43d0e8be60eff8becbd01bf0ab else
+                0x1001ca09473f775001ca09473f750ffb7ead100c830ffa88d5175b62cff79d1b795f028ffb7ead100c820f448485370211cff31bc8896b8108) else
+              (if s < 18 then
+                0x1001ca09473f77b001ca09473f756ffa88d5175b632ff8becbd01bf2ef54289ded872225 else
+                (if s < 19 then
+                  0x1001ca09473f76d001ca09473f73cf3ee181f051a24ff79d1b795f018ff31bc8896b81500026df712300d00e00eee068a08ff9db8339f01048 else
+                  0x1001ca09473f77f001ca09473f74f002bd1df7aa443002bd1df7aa43f002bd1df7aa43af4bc5b966e622b005cca60019c1f002e0ec621d61b00b43d0e8be616ff05be7497af0aa))))) else
+        (if s < 30 then
+          (if s < 25 then
+            (if s < 22 then
+              (if s < 21 then
+                0x1001ca09473f7910057a3bef54879002bd1df7aa475002bd1df7aa471001ca09473f761002bd1df7aa454e879895b1b7c30f3e8ce93bcc02cf49d0ba248a628ff79d1b795f02100b43d0e8be61cffb9fb83239510c else
+                0x1001ca09473f76f001ca09473f73effb7ead100c82af4bc5b966e6227002bd1df7aa41eff5d8e68115c1affb7be9c7c6316ff225f090ba60effb7ead100c80a9) else
+              (if s < 23 then
+                0x1001ca09473f781002bd1df7aa4790057a3bef5485500487273ee9b51002bd1df7aa44cf3606364ab7e30e8771b64094c2cf3e8ce93bcc028ffa88d5175b621004029cb8da51d00b43d0e8be610b else
+                (if s < 24 then
+                  0x1001ca09473f793002bd1df7aa48b002bd1df7aa487002bd1df7aa483001ca09473f762f4eb17304e2832ff8becbd01bf227 else
+                  0x1002bd1df7aa47900394128e7ee71002bd1df7aa455001ca09473f74d001ca09473f740f344201526ea30f3606364ab7e2ce879895b1b7c28ffb7ead100c821002e0ec621d61cff8e86e8985410b))) else
+            (if s < 27 then
+              (if s < 26 then
+                0x1001ca09473f783001ca09473f777002bd1df7aa467002bd1df7aa463002bd1df7aa45f00394128e7ee52f4eb17304e282effa88d5175b6228 else
+                0x1002bd1df7aa49d002bd1df7aa49900487273ee9b95001ca09473f77d001ca09473f765001ca09473f758f493a481c3de347) else
+              (if s < 28 then
+                0xf45a6358dbf0361 else
+                (if s < 29 then
+                  0xff8becbd01bf48f4ce769bda313c2 else
+                  0x1002bd1df7aa46eff71e654245d5b002e0ec621d64effe3bcb07b6c4ae83116e72ce142f334918530da3ef2ec7c5631a23b002bd1df7aa4268)))) else
+          (if s < 35 then
+            (if s < 32 then
+              (if s < 31 then
+                0x1001ca09473f76cffa88d5175b648f4ce769bda3139001ca09473f7244 else
+                0x1001ca09473f773002bd1df7aa46f00b43d0e8be65b005cca60019c4effb7be9c7c634af3e8ce93bcc042e8771b64094c3ef334918530da3b001ca09473f72b002bd1df7aa426a) else
+              (if s < 33 then
+                0x1001ca09473f778ffb7ead100c860ff05be7497af5cffa88d5175b654ff31bc8896b850f4bc5b966e6244ffb7ead100c841001ca09473f7308 else
+                (if s < 34 then
+                  0x1002bd1df7aa46effb9fb8323955b00b43d0e8be64effa5a39710944af49d0ba248a642f3e8ce93bcc03ee83116e72ce13b002bd1df7aa4268 else
+                  0xff05be7497af6100b43d0e8be655002e0ec621d651004029cb8da54cf4bc5b966e62405))) else
+            (if s < 37 then
+              (if s < 36 then
+                0xff71e654245d6700b43d0e8be662ffb9fb8323955eff31bc8896b856ff79d1b795f052f3ee181f051a466 else
+                0x1001ca09473f76cf54289ded87248ffa88d5175b63cff8becbd01bf3900487273ee9b0d002bd1df7aa409002bd1df7aa4047) else
+              (if s < 38 then
+                0x1001ca09473f77eff31bc8896b85af464e8e7e4184effb7ead100c84affa5a397109442ffb7be9c7c633effe3bcb07b6c3b001ca09473f71e8 else
+                (if s < 39 then
+                  0x1001ca09473f791002bd1df7aa4790057a3bef54875002bd1df7aa470ffa88d5175b66100b43d0e8be65ce8771b64094c54f414a073376450f334918530da4d004029cb8da545001ca09473f731002bd1df7aa42cc else
+                  0x100394128e7ee6eff79d1b795f05af464e8e7e4184b00b43d0e8be643005cca60019c3f002e0ec621d63b001ca09473f727002bd1df7aa41f002bd1df7aa41b002bd1df7aa417001ca09473f70eb)))))) else
+      (if s < 60 then
+        (if s < 50 then
+          (if s < 45 then
+            (if s < 42 then
+              (if s < 41 then
+                0x1001ca09473f78100487273ee9b74ff31bc8896b861002e0ec621d65cf414a073376454e833e2232e7450f414a07337644d002e0ec621d644ff31bc8896b84100487273ee9b2d001ca09473f720b else
+                0x1001ca09473f793002bd1df7aa48b002bd1df7aa487002bd1df7aa483001ca09473f77b002e0ec621d667005cca60019c6300b43d0e8be65ef464e8e7e41856ff79d1b795f04700394128e7ee32b) else
+              (if s < 43 then
+                0x1002bd1df7aa475001ca09473f771004029cb8da55cf334918530da54f414a073376450e8771b64094c4d00b43d0e8be644ffa88d5175b641002bd1df7aa4310057a3bef5482d002bd1df7aa429001ca09473f710c else
+                (if s < 44 then
+                  0x1001ca09473f782ffe3bcb07b6c66ffb7be9c7c6362ffa5a39710945effb7ead100c856f464e8e7e41852ff31bc8896b847001ca09473f7228 else
+                  0x1002bd1df7aa49d002bd1df7aa49900487273ee9b94ff8becbd01bf68ffa88d5175b664f54289ded87259001ca09473f7347))) else
+            (if s < 47 then
+              (if s < 46 then
+                0xf3ee181f051a5aff79d1b795f04eff31bc8896b84affb9fb8323954300b43d0e8be63eff71e654245d3a6 else
+                0xf4bc5b966e6261004029cb8da555002e0ec621d65100b43d0e8be64cff05be7497af405) else
+              (if s < 48 then
+                0x1002bd1df7aa47ae83116e72ce166f3e8ce93bcc062f49d0ba248a65effa5a39710945700b43d0e8be652ffb9fb83239547002bd1df7aa4328 else
+                (if s < 49 then
+                  0x1001ca09473f770ffb7ead100c860f4bc5b966e625cff31bc8896b850ffa88d5175b64cff05be7497af44ffb7ead100c841001ca09473f7288 else
+                  0x1002bd1df7aa47b001ca09473f776f334918530da66e8771b64094c62f3e8ce93bcc05effb7be9c7c6357005cca60019c5300b43d0e8be647002bd1df7aa433001ca09473f72ea)))) else
+          (if s < 55 then
+            (if s < 52 then
+              (if s < 51 then
+                0x1001ca09473f77cf4ce769bda3168ffa88d5175b659001ca09473f7344 else
+                0x1002bd1df7aa47af2ec7c5631a266f334918530da62e83116e72ce15effe3bcb07b6c57002e0ec621d652ff71e654245d47002bd1df7aa4328) else
+              (if s < 53 then
+                0xf4ce769bda3164ff8becbd01bf582 else
+                (if s < 54 then
+                  0xf45a6358dbf06a1 else
+                  0xf493a481c3de6d001ca09473f749001ca09473f73d001ca09473f72500487273ee9b0d002bd1df7aa409002bd1df7aa4047))) else
+            (if s < 57 then
+              (if s < 56 then
+                0xffa88d5175b67ef4eb17304e287300394128e7ee4f002bd1df7aa443002bd1df7aa43f002bd1df7aa43b001ca09473f72b001ca09473f71e8 else
+                0xff8e86e8985491002e0ec621d684ffb7ead100c880e879895b1b7c78f3606364ab7e74f344201526ea71001ca09473f761001ca09473f755002bd1df7aa44d00394128e7ee31002bd1df7aa428b) else
+              (if s < 58 then
+                0xff8becbd01bf7ef4eb17304e286f001ca09473f73f002bd1df7aa41f002bd1df7aa41b002bd1df7aa417001ca09473f70e7 else
+                (if s < 59 then
+                  0x100b43d0e8be691004029cb8da584ffa88d5175b680f3e8ce93bcc078e8771b64094c74f3606364ab7e71002bd1df7aa45500487273ee9b510057a3bef5484d002bd1df7aa429001ca09473f720b else
+                  0xffb7ead100c896ff225f090ba692ffb7be9c7c638aff5d8e68115c87002bd1df7aa482f4bc5b966e627affb7ead100c877001ca09473f763001ca09473f7329))))) else
+        (if s < 70 then
+          (if s < 65 then
+            (if s < 62 then
+              (if s < 61 then
+                0xffb9fb8323959100b43d0e8be684ff79d1b795f080f49d0ba248a678f3e8ce93bcc074e879895b1b7c71002bd1df7aa44d001ca09473f741002bd1df7aa431002bd1df7aa42d0057a3bef54829001ca09473f710c else
+                0xff05be7497af9700b43d0e8be68b002e0ec621d687005cca60019c82f4bc5b966e6277002bd1df7aa467002bd1df7aa463002bd1df7aa45f001ca09473f753001ca09473f722a) else
+              (if s < 63 then
+                0xff9db8339f019d00e00eee068a9900026df7123094ff31bc8896b88cff79d1b795f088f3ee181f051a7d001ca09473f765001ca09473f7348 else
+                (if s < 64 then
+                  0xf54289ded8727eff8becbd01bf72ffa88d5175b66f001ca09473f74b001ca09473f7265 else
+                  0xff31bc8896b890f4484853702184ffb7ead100c880ff79d1b795f078ffa88d5175b674ffb7ead100c871001ca09473f751001ca09473f72c8))) else
+            (if s < 67 then
+              (if s < 66 then
+                0xff8becbd01bf9700b43d0e8be692e8771b64094c8af3e8ce93bcc086f334918530da83005cca60019c7b002bd1df7aa477001ca09473f757002bd1df7aa453001ca09473f733002bd1df7aa42eb else
+                0xff79d1b795f090f448485370218100b43d0e8be679004029cb8da575002e0ec621d6705) else
+              (if s < 68 then
+                0xff31bc8896b897002e0ec621d692f3e8ce93bcc08ae7a2fd3b513e86f3e8ce93bcc083002e0ec621d67aff5d8e68115c77002bd1df7aa453002bd1df7aa42e9 else
+                (if s < 69 then
+                  0x1002e0ec621d69d004029cb8da59900b43d0e8be694f448485370218cff79d1b795f07c5 else
+                  0x1004029cb8da592f334918530da8af3e8ce93bcc086e8771b64094c8300b43d0e8be67affb7be9c7c6377002bd1df7aa453002bd1df7aa42e8)))) else
+          (if s < 75 then
+            (if s < 72 then
+              (if s < 71 then
+                0xffb7ead100c89cff8becbd01bf98ff79d1b795f094ffb7ead100c88cf4484853702188ff31bc8896b87c6 else
+                0xff8becbd01bf9eff8becbd01bf9af54289ded8728e3) else
+              (if s < 73 then
+                0xf3ee181f051a90ff79d1b795f084ff31bc8896b880ffb9fb8323957900b43d0e8be674ff8e86e8985471001ca09473f74d001ca09473f7288 else
+                (if s < 74 then
+                  0xf4bc5b966e6297004029cb8da58b002e0ec621d68700b43d0e8be682ff225f090ba677001ca09473f753001ca09473f72e7 else
+                  0xe83116e72ce19cf3e8ce93bcc098f49d0ba248a694ff79d1b795f08d00b43d0e8be68900026df712307d00487273ee9b5900487273ee9b348))) else
+            (if s < 78 then
+              (if s < 76 then
+                0xffb7ead100c896f4bc5b966e6292ff31bc8896b886ff8becbd01bf82ff05be7497af7affb7ead100c8766 else
+                (if s < 77 then
+                  0xf334918530da9ce8771b64094c98f3e8ce93bcc094ff8becbd01bf8d004029cb8da58900e00eee068a7d002bd1df7aa459002bd1df7aa4348 else
+                  0xf4ce769bda319eff8becbd01bf8e2)) else
+              (if s < 79 then
+                0xf2ec7c5631a29cf334918530da98e83116e72ce194ffb7ead100c88d002e0ec621d688ff9db8339f017d002bd1df7aa459002bd1df7aa4348 else
+                (if s < 80 then
+                  0xf4ce769bda319aff8becbd01bf8e2 else
+                  0xf45a6358dbf0a01)))))))
+
+theorem tail4_valid : tail4.valid = true := by decide +kernel
+
+def tail5 : Block where
+  ops := [
+    ⟨12891034973,[(true,1,2),(true,3,0)],102,true,true,false,(0,1)⟩,
+    ⟨29167275678,[(true,1,2),(false,3,0)],103,true,true,false,(0,1)⟩,
+    ⟨14457803531,[(true,3,0),(false,2,1)],114,false,true,true,(3,1)⟩,
+    ⟨402654813990,[(false,1,2),(false,3,0)],119,true,true,false,(0,1)⟩,
+    ⟨-5148924361052,[(false,3,0)],2,true,true,true,(3,1)⟩,
+    ⟨-4125486493035,[(true,3,0)],3,true,true,true,(3,1)⟩,
+    ⟨-322195371959,[(false,3,2)],6,false,true,true,(3,1)⟩,
+    ⟨-887554342917,[(true,3,2)],7,false,true,true,(3,1)⟩,
+    ⟨-76682010822,[(false,3,1)],12,false,true,true,(3,1)⟩,
+    ⟨-137949441302,[(true,3,1)],13,false,true,true,(3,1)⟩]
+  data s := stored (if s < 40 then
+      (if s < 20 then
+        (if s < 10 then
+          (if s < 5 then
+            (if s < 2 then
+              (if s < 1 then
+                0xf6a41ab09a9a001 else
+                0xf75dd8944b9436ff46421c4f06022) else
+              (if s < 3 then
+                0xefe37fc516d46cf885a730cb4038f7cbe94d1a46043 else
+                (if s < 4 then
+                  0xffdc4acabe743700bb8031be4c12f60c4fb41dda063 else
+                  0x100bb8031be4c48f6a258628d483cffdc4acabe7438ff69f7519092084))) else
+            (if s < 7 then
+              (if s < 6 then
+                0x100c23bb2e4627eef2144123272730006bb8126164af87eebafa52a3effdc4acabe743b0006bb81261616f7e8e30135bc0a7 else
+                0xff9c0defe4486cffbfc32525d43d00c915345b8825000d95029d3c18f5d9a7dbe0ea0c5) else
+              (if s < 8 then
+                0xff9c0defe4486f00c915345b885b000d95029d3c4ef6afed652a8442ffbfc32525d43eff29ba76b6660e6 else
+                (if s < 9 then
+                  0x100d5d170ac5891001395bdc7f684ef34d9cffa6878ff9c0defe44871000cbc3c50d05d000600bb2aba50f884ec6acfe444ffbfc32525d441000cbc3c50d029000600bb2aba1cf7aea6e1864a10b else
+                  0xff69f751909236f67ea32d4bbc1300bb8031be4c063)))) else
+          (if s < 15 then
+            (if s < 12 then
+              (if s < 11 then
+                0xf6a258628d484900bb8031be4c3cff69f751909238ffdc4acabe74144 else
+                0xef21441232727f00c23bb2e46272f87eebafa52a4b0006bb8126163eff69f75190923af85b367a639e170006bb8126160a7) else
+              (if s < 13 then
+                0xffdc4acabe7448ff69f75190923d000d95029d3c24f76b6d96e8d019000d95029d3c0c5 else
+                (if s < 14 then
+                  0x1000d95029d3c5af76b6d96e8d04effdc4acabe744b000d95029d3c42ff69f75190923e5 else
+                  0x1001395bdc7f690eff71582deca85001395bdc7f679000600bb2aba5cf88ba7ebf5fa50ffdc4acabe744d000600bb2aba44ff69f751909241000600bb2aba28f88ba7ebf5fa1d000600bb2aba10b))) else
+            (if s < 17 then
+              (if s < 16 then
+                0xff9c0defe4487effbfc32525d44eff69f75190924300bb8031be4c2af6621b87b31c1e5 else
+                0xff9c0defe4488100bb8031be4c60f6a258628d4854ffbfc32525d450ff69f751909244ffbfc32525d4206) else
+              (if s < 18 then
+                0x100c23bb2e46296ef21441232728aff9c0defe448830006bb81261662f87eebafa52a56ffbfc32525d452ff69f7519092470006bb8126162ef83eaed4cafe229 else
+                (if s < 19 then
+                  0xfdccaa9890886cfe62b346fff648f4eeeb76e8ee25000d95029d3c1900c915345b880c5 else
+                  0xfdccaa9890886ef6afed652a845b000d95029d3c4efe62b346fff64b00c915345b8842fe3efe11be6a266))))) else
+        (if s < 30 then
+          (if s < 25 then
+            (if s < 22 then
+              (if s < 21 then
+                0xef34d9cffa6891001395bdc7f68500d5d170ac5878fdccaa98908870f884ec6acfe45d000600bb2aba50fe62b346fff64d000cbc3c50d044f6c3ea7c8e4e29000600bb2aba1d000cbc3c50d010b else
+                0xfdccaa98908872ffdc4acabe745afe62b346fff64ef5050ba98d3e2b00bb8031be4c1e5) else
+              (if s < 23 then
+                0xfdccaa98908874f6a258628d4860ffdc4acabe745d00bb8031be4c54fe62b346fff650fe62b346fff62c6 else
+                (if s < 24 then
+                  0xef21441232729700c23bb2e4628afdccaa98908876f87eebafa52a62ffdc4acabe745f0006bb81261656fe62b346fff652f6e19ef6a5202f0006bb812616229 else
+                  0xff9c0defe44890fdccaa98908878ffbfc32525d460fe62b346fff654f5804f00715e305))) else
+            (if s < 27 then
+              (if s < 26 then
+                0xff9c0defe44892fdccaa9890887af75dd8944b9466ffbfc32525d462fe62b346fff656fe22766c25ca326 else
+                0xefe37fc516d49cff9c0defe44894fdccaa9890887cf885a730cb4068ffbfc32525d464fe62b346fff658f6a81d9cf10a347) else
+              (if s < 28 then
+                0xff69f751909212ffdc4acabe7406f75dd8944b94023 else
+                (if s < 29 then
+                  0xf885a730cb406cefe37fc516d438ff69f751909214ffdc4acabe7408f885a730cb40045 else
+                  0xf75dd8944b946eff69f751909216ffdc4acabe740a3)))) else
+          (if s < 35 then
+            (if s < 32 then
+              (if s < 31 then
+                0xffbfc32525d46cff9c0defe4483cff69f75190921900bb8031be4c14ffbfc32525d40cf6a258628d48086 else
+                0x10006bb8126167ef87eebafa52a72ffbfc32525d46f00c23bb2e4624aeebd520216ba3eff69f75190921b0006bb81261616ffbfc32525d40ef87eebafa52a0a9) else
+              (if s < 33 then
+                0x100bb8031be4c80f6a258628d4874ffbfc32525d470ff9c0defe44840ff69f75190921cffbfc32525d4106 else
+                (if s < 34 then
+                  0xffdc4acabe747300c915345b8826ff69f75190921f000d95029d3c1af6afed652a840e5 else
+                  0x1000cbc3c50d091000600bb2aba84f884ec6acfe478ffdc4acabe747500d5d170ac585d001395bdc7f650ef34d9cffa6845000cbc3c50d028ff69f751909221000600bb2aba1cf884ec6acfe410b))) else
+            (if s < 37 then
+              (if s < 36 then
+                0x100c915345b8893000d95029d3c86f6afed652a847affdc4acabe7476ff69f7519092225 else
+                0xfe62b346fff66cfdccaa98908848fe62b346fff624ffdc4acabe7418f6a258628d481500bb8031be4c086) else
+              (if s < 38 then
+                0xf87eebafa52a7f0006bb81261672fe62b346fff66eecedeeaac2fa4b00c23bb2e4623efe62b346fff626ffdc4acabe741af87eebafa52a170006bb8126160a9 else
+                (if s < 39 then
+                  0xf6a258628d488100bb8031be4c74fe62b346fff670fdccaa9890884cfe62b346fff628ffdc4acabe741c6 else
+                  0xffbfc32525d47efe62b346fff672fd68b88874d04efe62b346fff62b000d95029d3c26ffbfc32525d41ef76b6d96e8d01b000d95029d3c0e8)))))) else
+      (if s < 60 then
+        (if s < 50 then
+          (if s < 45 then
+            (if s < 42 then
+              (if s < 41 then
+                0x1000600bb2aba90f88ba7ebf5fa84ffbfc32525d481000600bb2aba78fe62b346fff675001395bdc7f65ced5fce0b539a51001395bdc7f644fe62b346fff62d000600bb2aba28ffbfc32525d420f88ba7ebf5fa1d000600bb2aba10d else
+                0x1000d95029d3c92f76b6d96e8d086ffbfc32525d483000d95029d3c7afe62b346fff676fd68b88874d052fe62b346fff62effbfc32525d4228) else
+              (if s < 43 then
+                0xffdc4acabe7484fe62b346fff678fdccaa98908854fe62b346fff63100bb8031be4c2cf6a258628d48206 else
+                (if s < 44 then
+                  0x10006bb81261696f87eebafa52a8affdc4acabe7486fe62b346fff67b00c23bb2e46262ecedeeaac2fa56fe62b346fff6330006bb8126162ef87eebafa52a229 else
+                  0x100bb8031be4c98f6a258628d488cffdc4acabe7488fe62b346fff67cfdccaa98908858fe62b346fff6346))) else
+            (if s < 47 then
+              (if s < 46 then
+                0xff69f75190927effdc4acabe742af6afed652a8427000d95029d3c1b00c915345b880e5 else
+                0xf884ec6acfe491000600bb2aba84ff69f751909281000cbc3c50d078ef34d9cffa685d001395bdc7f65100d5d170ac5844ffdc4acabe742cf884ec6acfe429000600bb2aba1d000cbc3c50d010b) else
+              (if s < 48 then
+                0xf6afed652a8493000d95029d3c86ff69f75190928300c915345b887affdc4acabe742e5 else
+                (if s < 49 then
+                  0xffbfc32525d490ff69f751909284ff9c0defe44860ffbfc32525d430f6a258628d482d00bb8031be4c206 else
+                  0xf87eebafa52a96ffbfc32525d4930006bb8126168aff69f751909286eebd520216ba6300c23bb2e46256ffbfc32525d432f87eebafa52a2f0006bb812616229)))) else
+          (if s < 55 then
+            (if s < 52 then
+              (if s < 51 then
+                0xf6a258628d4898ffbfc32525d49500bb8031be4c8cff69f751909288ff9c0defe44864ffbfc32525d4346 else
+                0xffdc4acabe7496ff69f75190928af75dd8944b94323) else
+              (if s < 53 then
+                0xf885a730cb409cffdc4acabe7498ff69f75190928cefe37fc516d468f885a730cb40345 else
+                (if s < 54 then
+                  0xf75dd8944b949effdc4acabe749aff69f75190928e3 else
+                  0xf6a81d9cf10a6cfe62b346fff648ffbfc32525d43cf885a730cb4038fdccaa98908824ff9c0defe4480cefe37fc516d4047))) else
+            (if s < 57 then
+              (if s < 56 then
+                0xfe22766c25ca6efe62b346fff64affbfc32525d43ef75dd8944b943afdccaa98908826ff9c0defe4480e6 else
+                0xf5804f00715e70fe62b346fff64cffbfc32525d440fdccaa98908828ff9c0defe448105) else
+              (if s < 58 then
+                0x10006bb8126167ef6e19ef6a52072fe62b346fff64f0006bb8126164affdc4acabe7442f87eebafa52a3efdccaa9890882b00c23bb2e46216ef21441232720a9 else
+                (if s < 59 then
+                  0xfe62b346fff674fe62b346fff65100bb8031be4c4cffdc4acabe7444f6a258628d4840fdccaa9890882c6 else
+                  0x100bb8031be4c82f5050ba98d3e76fe62b346fff652ffdc4acabe7446fdccaa9890882e5))))) else
+        (if s < 70 then
+          (if s < 65 then
+            (if s < 62 then
+              (if s < 61 then
+                0x1000cbc3c50d091000600bb2aba84f6c3ea7c8e4e79000cbc3c50d05cfe62b346fff655000600bb2aba50f884ec6acfe444fdccaa9890883100d5d170ac5829001395bdc7f61cef34d9cffa6810b else
+                0xfe3efe11be6a7b00c915345b885efe62b346fff657000d95029d3c52f6afed652a8446fdccaa989088326) else
+              (if s < 63 then
+                0x100c915345b8895000d95029d3c88f4eeeb76e8ee7cfe62b346fff658fdccaa989088345 else
+                (if s < 64 then
+                  0xf83eaed4cafe7f0006bb81261672ff69f75190925affbfc32525d44ef87eebafa52a4b0006bb8126163eff9c0defe4481eef21441232721700c23bb2e4620a9 else
+                  0xffbfc32525d480ff69f75190925cffbfc32525d450f6a258628d484d00bb8031be4c40ff9c0defe448206))) else
+            (if s < 67 then
+              (if s < 66 then
+                0xf6621b87b31c8300bb8031be4c76ff69f75190925effbfc32525d452ff9c0defe448225 else
+                0x1000600bb2aba90f88ba7ebf5fa85000600bb2aba78ff69f751909261000600bb2aba5cffdc4acabe7454f88ba7ebf5fa51000600bb2aba45001395bdc7f628eff71582deca1d001395bdc7f610b) else
+              (if s < 68 then
+                0xff69f751909263000d95029d3c5effdc4acabe7456f76b6d96e8d053000d95029d3c465 else
+                (if s < 69 then
+                  0x1000d95029d3c94f76b6d96e8d089000d95029d3c7cff69f751909264ffdc4acabe74585 else
+                  0x10006bb81261696f85b367a639e8aff69f7519092670006bb81261662f87eebafa52a5700c23bb2e4622eef2144123272227)))) else
+          (if s < 75 then
+            (if s < 72 then
+              (if s < 71 then
+                0xffdc4acabe748cff69f75190926900bb8031be4c64f6a258628d48584 else
+                0x100bb8031be4c9af67ea32d4bbc8eff69f75190926a3) else
+              (if s < 73 then
+                0xf7aea6e1864a91000600bb2aba85000cbc3c50d078ffbfc32525d460f884ec6acfe45d000600bb2aba51000cbc3c50d044ff9c0defe44830ef34d9cffa6829001395bdc7f61d00d5d170ac5810b else
+                (if s < 74 then
+                  0xff29ba76b66692ffbfc32525d462f6afed652a845f000d95029d3c5300c915345b8846ff9c0defe448326 else
+                  0xf5d9a7dbe0ea95000d95029d3c8900c915345b887cffbfc32525d464ff9c0defe448345))) else
+            (if s < 78 then
+              (if s < 76 then
+                0xf7e8e30135bc970006bb8126168affdc4acabe7466f87eebafa52a630006bb81261656ef21441232722f00c23bb2e462227 else
+                (if s < 77 then
+                  0xff69f751909298ffdc4acabe7468f6a258628d486500bb8031be4c584 else
+                  0xf60c4fb41dda9b00bb8031be4c8effdc4acabe746a3)) else
+              (if s < 79 then
+                0xf7cbe94d1a469cf885a730cb4068efe37fc516d4343 else
+                (if s < 80 then
+                  0xff46421c4f069ef75dd8944b946a2 else
+                  0xf6a41ab09a9aa01)))))))
+
+theorem tail5_valid : tail5.valid = true := by decide +kernel
+
+def tail6 : Block where
+  ops := [
+    ⟨234410801170,[(false,3,2),(false,1,0),(true,1,2)],20,false,true,false,(3,0)⟩,
+    ⟨-278885017385,[(false,2,3),(true,2,1),(false,0,1)],21,false,false,true,(3,1)⟩,
+    ⟨-173014840473,[(false,3,2),(false,1,2),(true,1,0)],32,true,false,true,(3,0)⟩,
+    ⟨-188469576091,[(false,0,1),(false,2,1),(true,2,3)],32,true,true,false,(3,1)⟩,
+    ⟨41490846024,[(false,1,2),(true,1,0),(false,3,2)],33,true,false,true,(3,0)⟩,
+    ⟨-145468776817,[(false,2,1),(true,2,3),(false,0,1)],33,true,true,false,(3,1)⟩,
+    ⟨-55731048523,[(true,0,1),(false,2,3),(true,2,1)],40,false,false,true,(3,1)⟩,
+    ⟨-224514340610,[(true,3,2),(false,1,0),(true,1,2)],40,false,true,false,(3,0)⟩,
+    ⟨400141801907,[(false,2,3),(true,2,1),(true,0,1)],41,false,false,true,(3,1)⟩,
+    ⟨35295549007,[(false,1,0),(true,1,2),(true,3,2)],41,false,true,false,(3,0)⟩,
+    ⟨203726434734,[(true,0,1),(false,2,1),(true,2,3)],52,true,true,false,(3,1)⟩,
+    ⟨-102671282289,[(false,2,1),(true,2,3),(true,0,1)],53,true,true,false,(3,1)⟩,
+    ⟨-217667605143,[(true,3,2),(true,1,0)],107,true,true,true,(4,1)⟩,
+    ⟨22664254773,[(false,0,1),(true,2,3)],108,true,false,false,(2,0)⟩,
+    ⟨-190090178874,[(false,3,2),(true,1,0)],108,true,true,true,(4,1)⟩,
+    ⟨2636013452,[(false,3,2),(false,1,0)],121,true,true,true,(4,1)⟩,
+    ⟨-541436173261,[(false,1,2),(false,1,0),(true,1,2)],24,false,true,false,(3,0)⟩,
+    ⟨339377099914,[(false,1,0),(true,1,2),(false,1,2)],25,false,true,false,(3,0)⟩,
+    ⟨220266014269,[(false,1,2),(true,1,0),(false,1,0)],25,true,false,true,(3,0)⟩,
+    ⟨179419117460,[(false,1,2),(false,1,2),(true,1,0)],26,true,false,true,(3,0)⟩,
+    ⟨81115828251,[(false,1,2),(false,1,0)],126,false,true,false,(3,0)⟩]
+  data s := stored (if s < 40 then
+      (if s < 20 then
+        (if s < 10 then
+          (if s < 5 then
+            (if s < 2 then
+              (if s < 1 then
+                0x10026ffff5f4e001 else
+                0x10012e2e1501b1300141d1e0f33062) else
+              (if s < 3 then
+                0xffffb82344536d000bc528866249001c3b77b28a3cffd7b7830b6739005628726e8624fffa8e7be08419003cf1ecb78515003a986a71e10d000fb158cfa00900245ac8928c04a else
+                (if s < 4 then
+                  0x10012e2e1501b1300141d1e0f33022 else
+                  0x1006450dd16c86d002f6f0ab1ae49005d2a4f59b33cffd7b7830b6738ffe15706bd1b24ff87d8f0a40319004fd4ce07a014ffcd2847ba4f0cfffc4225cbcc09000fb158cfa004a))) else
+            (if s < 7 then
+              (if s < 6 then
+                0xff9b67462d8b6effdc561dd4b44b0009a90c114842ffc8ba346a1f3f0009a90c11483b0074d16bb16b27001de34501bf1f009098d03e401b000b0063b1a4170045e3d1a48b0ea else
+                0x10044c01fb6676cffd94a54593b49005d2a4f59b33d000e4b7c037938ffac2acda22424ff74f60f53e819004b0788a4e614ff9f48a667ea0cffcd2847ba4f09003a986a71e104a) else
+              (if s < 8 then
+                0xffe06f429f9f72ffa9db49a78d4efff3062bafb54300299a24a7c73efff3062bafb53affcad3c6e5092affdf1a32fde61effed2fceeb471afff1fd144e01170045e3d1a48b0aa else
+                (if s < 9 then
+                  0xffc536caf02b78ffe4c788508c74ff802ece7e1770ff91f39a371c54ffe818508f8f50ffc46e6e64434d003693f8f81244ffbf112858d740ff9d06ae242230ffd232e73f192d00470452f08429000e159bed61210085986c8c9c1d008a8d6689fe10e else
+                  0x100013a3cbf18370012e2e1501b070012e2e1501b023)))) else
+          (if s < 15 then
+            (if s < 12 then
+              (if s < 11 then
+                0xffc748efaf266d000837c7564f48ffc04b6517ef3d00573c3aead9250061e754e4a519004b0788a4e60d004fd4ce07a009003cf1ecb785048 else
+                0xffdb44e43b7a73005d2a4f59b36f00334330b90f5b002d2785d7da4f0009a90c11484affaa07608fd242ffb414d18e0d3eff88dc0b3a3b3b0049b923266b2aff81efe3a4332700538c6cef281f0008c53139981b00538c6cef2816fff1fd144e010f000b0063b1a40af) else
+              (if s < 13 then
+                0x100024de001106cffcbb9e708fe490037ce35b72a39001abe5a9d88250061e754e4a514ff74f60f53e80cff87d8f0a40308fffa8e7be084048 else
+                (if s < 14 then
+                  0x10009746dbe25730024733f08d96efffcaf37c0fd5affee2f1d6a614f0011e0d367974aff9730df8e3e42ffcfebe453a43effadd3bfefd13b007d7645f5732affd92c1e8f0c270008c53139981f0081cc9f4d521b0008c531399816ffed2fceeb470f009098d03e400af else
+                  0xfff5540bb0c578ffc724822e1a74fff3062bafb571003693f8f8125cffa3716a146554ffe269d281de50ffd7b7830b674d006e622eaf3c44ff9cae3e41bb30ff68f11b72b32cff81efe3a433290061e754e4a5210085986c8c9c10d))) else
+            (if s < 17 then
+              (if s < 16 then
+                0x10007268dbd1573003b4bb1f8426effbbc06019d45b0022753661634effa6db9708ae4afff7abf726f4430039879ddc593effce9a3ca0763b0062b7eb57eb2aff72f42792dd2700538c6cef281f0008c53139981b00538c6cef2816ffdf1a32fde60f001de34501bf0af else
+                0xfff1c15ca0d778ffcfe2bf3f6674ffb90a4c4ffd70ffbf112858d7610045429fe94254ffe2752ae0a851004d7a673f914cff7f5c8d70c641001b613135cc31000c657524762d00729d6c20a5290061e754e4a51d000e159bed6110d) else
+              (if s < 18 then
+                0xffde21629e8f7affd41e567e6576fff3f2fabdf1670034e1d2651a63006b75cb5d2c5eff9d328af76657000ab24f767752fff6df5e100146fff10443eeaa32ffe70137ce802ea else
+                (if s < 19 then
+                  0xff879e8fb6ac6cffde7f7889b748ff9d328af7663d000ab24f76773900507a0e121825001abe5a9d881900573c3aead914ffac2acda2240cffe15706bd1b09005628726e8604a else
+                  0xffde21629e8f7effe2343d68f772ffcbb9e708fe5aff8022fadaf54effee2f1d6a6143002d2785d7da3f0022753661633b002d83ec1e412aff72f42792dd1effd92c1e8f0c1aff81efe3a433170074d16bb16b0ac))))) else
+        (if s < 30 then
+          (if s < 25 then
+            (if s < 22 then
+              (if s < 21 then
+                0xffc536caf02b90fff5540bb0c584fff1c15ca0d780feef1962ba5e78ff3c4c35652874ff8b37e15fb270ffc639b32e1e60ff7479123e4d54ff82bc506a6150ff9aa3ffdad24cffe269d281de450045429fe94240ffad9712e0f730ff7020506e2d2cfef2103412602900729d6c20a520ff81efe3a4331d00470452f084112 else
+                0xffd41e567e657effb1325937376f000837c7564f5affef1baf556d4b0009a90c114842ffa6db9708ae3f0011e0d367973b002d83ec1e41270062b7eb57eb1f007d7645f5731b0049b923266b16ffcad3c6e5090ec) else
+              (if s < 23 then
+                0xffe4c788508c90ffc724822e1a84ffcfe2bf3f6680ff3c4c35652878ff4de782e1e074ff910b27f2e870fff05017e5de60ffcbb9e708fe5cfff982153e2e54ff42ea8cc2ba50ffca130a8c804cffa3716a146545004d7a673f9141003900a8b17430fff8be36f4642cff7020506e2d29000c6575247620ff68f11b72b31cffd232e73f19113 else
+                (if s < 24 then
+                  0xffe06f429f9f92ffdb44e43b7a8b0009746dbe25870007268dbd1582ffe2343d68f77b000837c7564f66ffde21629e8f62ffbb023e7d8357000837c7564f46ffcfb064977932ffe70137ce8022b else
+                  0xff802ece7e1790fff3062bafb584ffb90a4c4ffd80ff8b37e15fb278ff910b27f2e874ff36937f725e70ffe818508f8f60ffd41e567e655cffb22b5b1c0f54ff6ad4a0f9f050ff73a34489a94cffd7b7830b6744ffe2752ae0a8410083d0e498ee31003900a8b1742cffad9712e0f729001b613135cc20ff9cae3e41bb1cff9d06ae2422113))) else
+            (if s < 27 then
+              (if s < 26 then
+                0xff9b67462d8b97005d2a4f59b38b0024733f08d987003b4bb1f84282ffb13259373777002f6f0ab1ae6700038d61301362fffb28f1baac5eff928a76708652ffcbb9e708fe46ffcfb06497792efff10443eeaa22c else
+                0xffffb82344539d006450dd16c8990044c01fb66794ffc748efaf268d00024de0011088ff879e8fb6ac7cffd41e567e6568ffde21629e8f64ffbccd83475e58ff94d2ff048834a) else
+              (if s < 28 then
+                0x10025c5c2a0363700013a3cbf18122 else
+                (if s < 29 then
+                  0xffd41e567e656cffe70137ce80490012e2e1501b3d000ab24f7677250037ce35b72a19000e4b7c03790cffd7b7830b6708ffd7b7830b67048 else
+                  0xfff3f2fabdf17f000837c7564f73002f6f0ab1ae6f001720192f155afff5679641964f003a6f6e63524b006aac861e3d430086d54d95653f00ba1e2e3ba23b0011e0d367972b00227536616326ffce9a3ca0761effadd3bfefd11aff88dc0b3a3b16fff3062bafb50f0009a90c11480b0)))) else
+          (if s < 35 then
+            (if s < 32 then
+              (if s < 31 then
+                0xffde21629e8f6cfff10443eeaa490012e2e1501b38ff9d328af76624ffc04b6517ef15005d2a4f59b30d005d2a4f59b309001c3b77b28a048 else
+                0x10034e1d2651a7effde21629e8f7300038d6130136effb538c44a705affd01e76ec904f002170a631d24affd57c50935b4300538c6cef283f0086d54d95653affa6db9708ae2b002d2785d7da270039879ddc591effcfebe453a41affb414d18e0d1700299a24a7c70effc8ba346a1f0b0) else
+              (if s < 33 then
+                0xffbf112858d780ffc639b32e1e78fff05017e5de74ffe818508f8f710061e754e4a55d00160e8135be55003b57a08ac45100250a3d47144d004f0473948a44ffe2752ae0a831004d7a673f912d0045429fe94228ff7f5c8d70c620ffbf112858d710e else
+                (if s < 34 then
+                  0x1006b75cb5d2c7efffb28f1baac6f001720192f155affdf1a32fde64f008bc1c1f8ec4aff576c34378e42ffd57c50935b3f006aac861e3d3b0009a90c11482affee2f1d6a6126fff7abf726f41eff9730df8e3e1affaa07608fd216fff3062bafb50f0009a90c11480af else
+                  0x1003693f8f81284ffcbb9e708fe74ffd41e567e65710061e754e4a560ff74f60f53e854ffc64862e98250ff5bf74722684d004f0473948a40ffd7b7830b6730ffa3716a14652cffe269d281de29006e622eaf3c1d003693f8f81210d))) else
+            (if s < 37 then
+              (if s < 36 then
+                0x100334330b90f8afffcaf37c0fd86ffbbc06019d482ffcbb9e708fe7b000837c7564f77001720192f1566ffb538c44a7063001720192f155f00515253959a5700164d6343b053009e08e7291446ffcbb9e708fe33000837c7564f2efff6df5e100122e else
+                0xffbccd83475e6d000bc806e98248fff10443eeaa3cffe70137ce8038ffde7f7889b724ffcbb9e708fe19000837c7564f14ffd94a54593b0d002f6f0ab1ae09000bc528866204a) else
+              (if s < 38 then
+                0xff9d328af7667effbb023e7d837300515253959a5affe985e49b514f008bc1c1f8ec43002170a631d23f003a6f6e63523affef1baf556d2affa6db9708ae1f0011e0d367971b0009a90c114816ffdc561dd4b40ac else
+                (if s < 39 then
+                  0xff91f39a371c90ffa3716a1465850045429fe94280ff7479123e4d78fff982153e2e74ffb22b5b1c0f7100160e8135be60ff74f60f53e85cffa173efd10854ff93fd12994a50ff95abe8e7864cff5bf74722684500250a3d471440ff73a34489a930ffca130a8c802cff9aa3ffdad229004d7a673f9120ffd7b7830b671cffc46e6e6443113 else
+                  0x1000ab24f76777eff928a7670866f00164d6343b05affe985e49b514affdf1a32fde642ffd01e76ec903efff5679641963aff8022fadaf5270022753661631effee2f1d6a611b002d2785d7da16ffa9db49a78d0ec)))))) else
+      (if s < 60 then
+        (if s < 50 then
+          (if s < 45 then
+            (if s < 42 then
+              (if s < 41 then
+                0xffe818508f8f90ffe269d281de84ffe2752ae0a880ff82bc506a6178ff42ea8cc2ba74ff6ad4a0f9f071003b57a08ac460ffc64862e9825cff93fd12994a54ff5991fe982e50ff93fd12994a4cffc64862e98245003b57a08ac440ff6ad4a0f9f030ff42ea8cc2ba2cff82bc506a6128ffe2752ae0a820ffe269d281de1cffe818508f8f113 else
+                0xffa9db49a78d93002d2785d7da8affee2f1d6a618700227536616382ff8022fadaf57afff56796419666ffd01e76ec9062ffdf1a32fde65effe985e49b515700164d6343b046ff928a76708633000ab24f767722c) else
+              (if s < 43 then
+                0xffc46e6e644390ffd7b7830b6785004d7a673f9180ff9aa3ffdad278ffca130a8c8074ff73a34489a97100250a3d471460ff5bf74722685cff95abe8e78654ff93fd12994a50ffa173efd1084cff74f60f53e84500160e8135be40ffb22b5b1c0f30fff982153e2e2cff7479123e4d290045429fe94220ffa3716a14651cff91f39a371c113 else
+                (if s < 44 then
+                  0xffdc561dd4b4970009a90c11488b0011e0d3679786ffa6db9708ae82ffef1baf556d77003a6f6e635267002170a631d263008bc1c1f8ec5effe985e49b515300515253959a46ffbb023e7d832eff9d328af76622c else
+                  0x1000bc52886629d002f6f0ab1ae98ffd94a54593b95000837c7564f8cffcbb9e708fe88ffde7f7889b77cffe70137ce8068fff10443eeaa65000bc806e98258ffbccd83475e34a))) else
+            (if s < 47 then
+              (if s < 46 then
+                0xfff6df5e10017f000837c7564f72ffcbb9e708fe6f009e08e729145b00164d6343b04f00515253959a4b001720192f1542ffb538c44a703f001720192f153b000837c7564f2affcbb9e708fe26ffbbc06019d41efffcaf37c0fd1b00334330b90f16e else
+                0x1003693f8f81291006e622eaf3c84ffe269d281de78ffa3716a146574ffd7b7830b6771004f0473948a60ff5bf747226854ffc64862e98250ff74f60f53e84d0061e754e4a540ffd41e567e6530ffcbb9e708fe2d003693f8f8121cd) else
+              (if s < 48 then
+                0x10009a90c114896fff3062bafb592ffaa07608fd28aff9730df8e3e86fff7abf726f482ffee2f1d6a617b0009a90c114877006aac861e3d66ffd57c50935b62ff576c34378e5f008bc1c1f8ec56ffdf1a32fde653001720192f1546fffb28f1baac33006b75cb5d2c22f else
+                (if s < 49 then
+                  0xffbf112858d790ff7f5c8d70c6810045429fe94279004d7a673f9174ffe2752ae0a871004f0473948a5d00250a3d471455003b57a08ac45100160e8135be4d0061e754e4a544ffe818508f8f30fff05017e5de2cffc639b32e1e28ffbf112858d720e else
+                  0xffc8ba346a1f9700299a24a7c792ffb414d18e0d8affcfebe453a4870039879ddc5983002d2785d7da7affa6db9708ae770086d54d95656700538c6cef2862ffd57c50935b5f002170a631d256ffd01e76ec9052ffb538c44a704700038d61301332ffde21629e8f2f0034e1d2651a230)))) else
+          (if s < 55 then
+            (if s < 52 then
+              (if s < 51 then
+                0x1001c3b77b28a9d005d2a4f59b399005d2a4f59b394ffc04b6517ef8cff9d328af7667d0012e2e1501b68fff10443eeaa58ffde21629e8f348 else
+                0x10009a90c114896fff3062bafb592ff88dc0b3a3b8affadd3bfefd186ffce9a3ca076830022753661637b0011e0d367977700ba1e2e3ba2670086d54d956563006aac861e3d5f003a6f6e635256fff56796419653001720192f1547002f6f0ab1ae33000837c7564f2efff3f2fabdf1230) else
+              (if s < 53 then
+                0xffd7b7830b679cffd7b7830b6799000e4b7c0379950037ce35b72a89000ab24f76777d0012e2e1501b64ffe70137ce8058ffd41e567e65348 else
+                (if s < 54 then
+                  0x100013a3cbf188f0025c5c2a0366a2 else
+                  0xff94d2ff04886cffbccd83475e48ffde21629e8f3cffd41e567e6538ff879e8fb6ac2500024de0011018ffc748efaf26150044c01fb6670d006450dd16c808ffffb823445304a))) else
+            (if s < 57 then
+              (if s < 56 then
+                0xfff10443eeaa7effcfb064977972ffcbb9e708fe5aff928a7670864efffb28f1baac4300038d6130133f002f6f0ab1ae3affb1325937372b003b4bb1f8421f0024733f08d91b005d2a4f59b316ff9b67462d8b0ac else
+                0xff9d06ae242290ff9cae3e41bb85001b613135cc80ffad9712e0f779003900a8b174750083d0e498ee70ffe2752ae0a860ffd7b7830b675cff73a34489a954ff6ad4a0f9f050ffb22b5b1c0f4cffd41e567e6544ffe818508f8f40ff36937f725e30ff910b27f2e82cff8b37e15fb228ffb90a4c4ffd20fff3062bafb51cff802ece7e17113) else
+              (if s < 58 then
+                0xffe70137ce807effcfb06497796f000837c7564f5affbb023e7d834affde21629e8f3f000837c7564f3affe2343d68f7270007268dbd151f0009746dbe251affdb44e43b7a16ffe06f429f9f0eb else
+                (if s < 59 then
+                  0xffd232e73f1990ff68f11b72b385000c6575247680ff7020506e2d78fff8be36f46475003900a8b17471004d7a673f9160ffa3716a14655cffca130a8c8054ff42ea8cc2ba50fff982153e2e4cffcbb9e708fe44fff05017e5de40ff910b27f2e830ff4de782e1e02cff3c4c35652828ffcfe2bf3f6620ffc724822e1a1cffe4c788508c113 else
+                  0xffcad3c6e509930049b923266b8b007d7645f573870062b7eb57eb83002d83ec1e417b0011e0d3679766ffa6db9708ae630009a90c11485effef1baf556d57000837c7564f46ffb13259373732ffd41e567e6522c))))) else
+        (if s < 70 then
+          (if s < 65 then
+            (if s < 62 then
+              (if s < 61 then
+                0x100470452f08490ff81efe3a4338500729d6c20a580fef21034126078ff7020506e2d74ffad9712e0f7710045429fe94260ffe269d281de5cff9aa3ffdad254ff82bc506a6150ff7479123e4d4cffc639b32e1e40ff8b37e15fb230ff3c4c3565282cfeef1962ba5e28fff1c15ca0d720fff5540bb0c51cffc536caf02b112 else
+                0x10074d16bb16b96ff81efe3a4338affd92c1e8f0c86ff72f42792dd83002d83ec1e417700227536616367002d2785d7da62ffee2f1d6a615eff8022fadaf552ffcbb9e708fe46ffe2343d68f72effde21629e8f22c) else
+              (if s < 63 then
+                0x1005628726e869cffe15706bd1b98ffac2acda2249500573c3aead98d001abe5a9d888900507a0e12187d000ab24f767768ff9d328af76664ffde7f7889b758ff879e8fb6ac34a else
+                (if s < 64 then
+                  0xffe70137ce8072fff10443eeaa6efff6df5e10015b000ab24f76774eff9d328af7664b006b75cb5d2c430034e1d2651a3efff3f2fabdf13affd41e567e652affde21629e8f26a else
+                  0x1000e159bed61910061e754e4a58500729d6c20a579000c6575247675001b613135cc70ff7f5c8d70c661004d7a673f9154ffe2752ae0a8510045429fe9424cffbf112858d740ffb90a4c4ffd30ffcfe2bf3f662cfff1c15ca0d728d))) else
+            (if s < 67 then
+              (if s < 66 then
+                0x1001de34501bf96ffdf1a32fde69300538c6cef288b0008c53139988700538c6cef2882ff72f42792dd7b0062b7eb57eb76ffce9a3ca076670039879ddc5962fff7abf726f45effa6db9708ae5700227536616352ffbbc06019d447003b4bb1f842330007268dbd152ef else
+                0x10085986c8c9c910061e754e4a580ff81efe3a43378ff68f11b72b374ff9cae3e41bb71006e622eaf3c5cffd7b7830b6754ffe269d281de50ffa3716a14654d003693f8f81244fff3062bafb530ffc724822e1a2cfff5540bb0c528d) else
+              (if s < 68 then
+                0x1009098d03e4096ffed2fceeb47930008c53139988b0081cc9f4d52870008c531399882ffd92c1e8f0c7b007d7645f57376ffadd3bfefd166ffcfebe453a462ff9730df8e3e5f0011e0d3679756ffee2f1d6a6152fffcaf37c0fd470024733f08d9330009746dbe252ef else
+                (if s < 69 then
+                  0xfffa8e7be0849cff87d8f0a40398ff74f60f53e8950061e754e4a58d001abe5a9d887d0037ce35b72a68ffcbb9e708fe5900024de00110348 else
+                  0x1000b0063b1a496fff1fd144e019300538c6cef288b0008c53139988700538c6cef2882ff81efe3a4337b0049b923266b76ff88dc0b3a3b66ffb414d18e0d62ffaa07608fd25f0009a90c114857002d2785d7da5300334330b90f47005d2a4f59b332ffdb44e43b7a2ef)))) else
+          (if s < 75 then
+            (if s < 72 then
+              (if s < 71 then
+                0x1003cf1ecb7859d004fd4ce07a099004b0788a4e6950061e754e4a58900573c3aead97cffc04b6517ef65000837c7564f58ffc748efaf26348 else
+                0x10012e2e1501b9f0012e2e1501b9b00013a3cbf186a3) else
+              (if s < 73 then
+                0x1008a8d6689fe910085986c8c9c85000e159bed618100470452f08478ffd232e73f1974ff9d06ae242270ffbf112858d761003693f8f8125cffc46e6e644354ffe818508f8f50ff91f39a371c4cff802ece7e1730ffe4c788508c2cffc536caf02b28e else
+                (if s < 74 then
+                  0x10045e3d1a48b96fff1fd144e018affed2fceeb4786ffdf1a32fde682ffcad3c6e50976fff3062bafb56700299a24a7c762fff3062bafb55effa9db49a78d52ffe06f429f9f2ea else
+                  0x1003a986a71e19cffcd2847ba4f98ff9f48a667ea95004b0788a4e68cff74f60f53e888ffac2acda2247d000e4b7c037969005d2a4f59b364ffd94a54593b590044c01fb66734a))) else
+            (if s < 78 then
+              (if s < 76 then
+                0x10045e3d1a48b93000b0063b1a48b009098d03e4087001de34501bf830074d16bb16b7b0009a90c114866ffc8ba346a1f630009a90c11485effdc561dd4b456ff9b67462d8b32a else
+                (if s < 77 then
+                  0x1000fb158cfa09cfffc4225cbcc98ffcd2847ba4f95004fd4ce07a08cff87d8f0a40388ffe15706bd1b7cffd7b7830b6769005d2a4f59b365002f6f0ab1ae59006450dd16c834a else
+                  0x100141d1e0f339f0012e2e1501b8e2)) else
+              (if s < 79 then
+                0x100245ac8928c9d000fb158cfa099003a986a71e195003cf1ecb7858cfffa8e7be08489005628726e867cffd7b7830b6769001c3b77b28a65000bc528866258ffffb823445334a else
+                (if s < 80 then
+                  0x100141d1e0f339b0012e2e1501b8e2 else
+                  0x10026ffff5f4ea01)))))))
+
+theorem tail6_valid : tail6.valid = true := by decide +kernel
+
+def tail7 : Block where
+  ops := [
+    ⟨21610881737,[(false,1,2),(false,2,3),(true,2,0)],18,false,false,true,(2,1)⟩,
+    ⟨-338231877800,[(false,3,2),(false,2,1),(true,2,0)],18,false,true,true,(2,1)⟩,
+    ⟨896309378227,[(false,2,1),(true,2,0),(false,3,2)],19,false,true,true,(2,1)⟩,
+    ⟨99586382982,[(false,1,2),(false,2,0),(true,2,3)],22,true,true,false,(2,1)⟩,
+    ⟨-365838164193,[(false,3,2),(false,2,0),(true,2,1)],22,true,true,true,(2,1)⟩,
+    ⟨-23326623452,[(false,2,0),(true,2,3),(false,1,2)],23,true,true,false,(2,1)⟩,
+    ⟨601809499161,[(false,2,0),(true,2,1),(false,3,2)],23,true,true,true,(2,1)⟩,
+    ⟨-158750460768,[(true,1,2),(false,2,3),(true,2,0)],38,false,false,true,(2,1)⟩,
+    ⟨357121524624,[(true,3,2),(false,2,1),(true,2,0)],38,false,true,true,(2,1)⟩,
+    ⟨207934606178,[(false,2,3),(true,2,0),(true,1,2)],39,false,false,true,(2,1)⟩,
+    ⟨-227467224190,[(false,2,1),(true,2,0),(true,3,2)],39,false,true,true,(2,1)⟩,
+    ⟨101331147808,[(true,3,2),(false,2,0),(true,2,1)],42,true,true,true,(2,1)⟩,
+    ⟨-494979939336,[(false,2,0),(true,2,3),(true,1,2)],43,true,true,false,(2,1)⟩,
+    ⟨7872442757,[(false,2,0),(true,2,1),(true,3,2)],43,true,true,true,(2,1)⟩,
+    ⟨127388592888,[(false,0,2),(false,2,3),(true,2,1)],66,false,false,false,(2,1)⟩,
+    ⟨386332703241,[(false,0,2),(false,2,1),(true,2,3)],66,false,true,false,(2,1)⟩,
+    ⟨-154796523420,[(false,2,3),(true,2,1),(false,0,2)],67,false,false,false,(2,1)⟩,
+    ⟨154796523420,[(false,2,0),(false,2,1),(true,2,3)],68,false,true,true,(2,1)⟩,
+    ⟨-154796523420,[(false,2,3),(true,2,1),(false,2,0)],69,false,false,true,(2,1)⟩,
+    ⟨161437436580,[(true,0,2),(false,2,1),(true,2,3)],86,false,true,false,(2,1)⟩,
+    ⟨-151885248903,[(false,2,3),(true,2,1),(true,0,2)],87,false,false,false,(2,1)⟩,
+    ⟨-231122761367,[(false,2,1),(true,2,3),(true,0,2)],87,false,true,false,(2,1)⟩,
+    ⟨161437436580,[(true,2,0),(false,2,1),(true,2,3)],88,false,true,true,(2,1)⟩,
+    ⟨-161437436580,[(false,2,3),(true,2,1),(true,2,0)],89,false,false,true,(2,1)⟩]
+  data s := stored (if s < 40 then
+      (if s < 20 then
+        (if s < 10 then
+          (if s < 5 then
+            (if s < 2 then
+              (if s < 1 then
+                0x0 else
+                0x0) else
+              (if s < 3 then
+                0x100799edbbc4c6cffe40ef1298d48ffbfd79af3433d00d5b84f9f7c38ff0253f89a2724ff67fd1c6e7918ffb647eb022114ffa9c4ba3dc70d0081f002dc0b09010df03d7da804a else
+                (if s < 4 then
+                  0x0 else
+                  0x100e198ca7e9b6cffccdf218d07490044097534e13d00d0b033bcb338ff28f1494b7e24ffaad2589f1f18ffb13fcf1f5814ffeedbcdd4000d0081f002dc0b049))) else
+            (if s < 7 then
+              (if s < 6 then
+                0xffc9c9be65567effce3c52d85b6eff91c90166c15aff51828806854f0021400762184aff3e00b4a35042ff684c525b2d3effb647eb02213b004799ade7e827009571d63f401f01011a1208151b00d5b84f9f7c16ffe7766187370ed else
+                0x10134fbf2abb66d004adcf246ac490061b268dfd93d00886c97853138ff45d493755924ffc87b4c4a1718ff327c54e4961500190982fdf00cffeedbcdd40008ffa9c4ba3dc704a) else
+              (if s < 8 then
+                0xffa4fb7928147f00ae67af050772ffe7d8f634615b00b94fb80f954eff51828806854affc87b4c4a1742ffdb3c36ea813eff75025b28883b00350a53f57a2b0061b268dfd91efffb15f870b61affcb5bfab1fd16ffe7766187370ad else
+                (if s < 9 then
+                  0xfe9e7aa791cc90ff857395639084ffaa41daa0d2810045d82c5c06790011fce7f36f74ff8a7b156c9c70ffbd7452622560ff67645d94855d0133e890ee9d55006bfe389e385100cd1a8fd17e4d000b739a800244ff92163f70754101bd230f7e2b3101caa469268c2d0179a274a2f928ff92163f707521000b739a80021cff85003b77ae113 else
+                  0x0)))) else
+          (if s < 15 then
+            (if s < 12 then
+              (if s < 11 then
+                0xff8644a1a8076cff813c85c53e3d0005081be2c938ff327c54e4960cffb13fcf1f5808ffb647eb0221046 else
+                0x100b2e9e8f4bb73004070511f8a6eff8c7c0609d95affbd75ec22894effb3150b10dd4b00abec6aa7344301dffb7ca76b3f0081f002dc0b3affe741d11ad12aff8e9621757d26ff91c90166c11affcb5bfab1fd0f00d5b84f9f7c0ad) else
+              (if s < 13 then
+                0xffdad3b77a526d001da8f3aaf83cffbd2ac3cf5a38ffc87b4c4a170cffaad2589f1f08ff67fd1c6e79046 else
+                (if s < 14 then
+                  0xff79a1f79b227f00cc23f7a39772fffceb34623b6eff5c1227be775aff5db5346f024eff44de0c779e4aff06e4805d96430058423237423eff0d51f6ddcf3affcb09e59b822b0001d53bf18526ffe7d8f634611eff91c90166c116fffb15f870b60f01011a1208150af else
+                  0xff857395639090ffd59b5c2dc480fff2d40586a178ffd999f6d7c574ff9d73e36fdf70fffdbacbc26160ff49eba953525d00e8480258d3550097460dd5405100e8480258d34cffed94a21abc44ffe011d817694100104a7e7bb831002ec79e38a62cffa458b4201828ffd59b5c2dc421000b739a8002111))) else
+            (if s < 17 then
+              (if s < 16 then
+                0x100964bb951597300c3dc81e00b6eff131eaafa4c5aff75dc3e3aa14effe81f5f06574affeedbcdd40043015354be1f993effac55c7900e3aff9539e824eb2b009d7c00562226ffe7d8f634611b0061b268dfd90f009571d63f400ad else
+                0xffaa41daa0d290ffd59b5c2dc485002a9c7cecd07900cd909171d57500069f43f40570ff4b6c884ea760fffdbacbc2615d00e25c66cdb95500d4db0d25585100e25c66cdb94cfff8b2afdf9844ff384909011341006882f4224131011c50c2527d2d007e64c9b04128ffd59b5c2dc41cff92163f7075111) else
+              (if s < 18 then
+                0xffc9c9be655696ffa4fb79281492ff79a1f79b2287002867a9e8957affe667ee08b87700cbc62c2d69670109dce8e3dc63014523873cf65f00350a53f57a57004799ade7e852ffe7766187374700788f70b2c9330011c16f95aa2ed else
+                (if s < 19 then
+                  0xfff645f978846d001ce34a29db3cffd962af4ea938ff45d49375590cff28f1494b7e08ff0253f89a27046 else
+                  0x1002867a9e8957f004799ade7e873009ba6c4649d4eff8cc0e583f84aff75dc3e3aa142ffbd75ec22893eff75dc3e3aa13b009d7c0056221f0001d53bf1851aff8e9621757d17004799ade7e80ab))))) else
+        (if s < 30 then
+          (if s < 25 then
+            (if s < 22 then
+              (if s < 21 then
+                0x10045d82c5c0690fff2d40586a185002a9c7cecd081014b7bdcf6b879005e244093747500c9310e9fce7101150372321560ffa458b420185cfff9d183d4285500a88c4b05b85100196d0a8da54d012fe1b040bb4500b7f7c2fb7d410115b24dda8b3100196d0a8da52cff4c5be0233a29007e64c9b04120ffa458b420181d0179a274a2f9113 else
+                0xffe667ee08b87f00350a53f57a6effca300289694f001c37eb7f4f4affb3150b10dd42ffe81f5f06573effb3150b10dd3aff9539e824eb1effcb09e59b821affe741d11ad11700350a53f57a0eb) else
+              (if s < 23 then
+                0x10011fce7f36f90ffd999f6d7c58500cd909171d581005e244093747900957171de9671009e52f198d861001797ce9c205cff97e9072889550117f782182a50ffceb45d7e8c4d00e8480258d34500e25c66cdb94100695cd7345a3100196d0a8da529011c50c2527d21002ec79e38a61d01caa469268c111 else
+                (if s < 24 then
+                  0x100ae67af05079300b2e9e8f4bb8b00cc23f7a3978700964bb9515983004799ade7e87b0006dd57d44e67007fd30cab2a62ff8e9621757d5f003367bb1bd556ff8752857d1c52ff91c90166c14700952da0562b330011c16f95aa22d else
+                  0xff8a7b156c9c90ff9d73e36fdf8500069f43f4058100c9310e9fce7900957171de96750194f78ba82071006882f4224161000ed976500f5d00695cd7345a55012f476e027051011e25fe44024d00bde35e869745011766bac33341006719b37b863100695cd7345a2d0115b24dda8b29006882f422412100104a7e7bb81d01bd230f7e2b113))) else
+            (if s < 27 then
+              (if s < 26 then
+                0xffce3c52d85b97004070511f8a8afffceb34623b8700c3dc81e00b8300350a53f57a76ff9539e824eb66ffe239b5380862ffe8b2d9467a5effc4c1a2828d570119a4951e4252ffe7d8f634614700952da0562b2f00788f70b2c922d else
+                0x100799edbbc4c9d00e198ca7e9b990134fbf2abb694ff8644a1a8078cffdad3b77a5288fff645f978847d0011c16f95aa6900788f70b2c96500952da0562b59011f7e809e9e34a) else
+              (if s < 28 then
+                0x0 else
+                (if s < 29 then
+                  0x10011c16f95aa6d00172fcf9c8648fffa919ff9243cffd962af4ea924ffbd2ac3cf5a190005081be2c91500886c9785310d00d0b033bcb30900d5b84f9f7c049 else
+                  0x100cbc62c2d697f0006dd57d44e72ff9539e824eb6efffceb34623b4f009bba1958354affcf381e6c323effb3150b10dd2aff75dc3e3aa126ffac55c7900e1eff0d51f6ddcf1b0081f002dc0b16ff75025b28880effb647eb02210ad)))) else
+          (if s < 35 then
+            (if s < 32 then
+              (if s < 31 then
+                0x100788f70b2c96d007dfdd0b9a548fffa919ff92439001ce34a29db25001da8f3aaf818ff813c85c53e150061b268dfd90d0044097534e108ffbfd79af343049 else
+                0x10109dce8e3dc7f007fd30cab2a72ffe239b538086eff79a1f79b225b0068d7fb081f4f007cb3a75a114affaa69d92ef042ffcf381e6c323affe81f5f06572affbd75ec228927015354be1f991f0058423237421b01dffb7ca76b16ffdb3c36ea810eff684c525b2d0af) else
+              (if s < 33 then
+                0xffbd7452622590fffdbacbc26184ff4b6c884ea78101150372321579009e52f198d875006882f4224170ffd59b5c2dc45d00cd909171d554ffb0e11e94d751004f92c0b8304cffdb09bc34a045011766bac3333100e25c66cdb92d00b7f7c2fb7d28ff384909011320ffe011d817691cff92163f7075111 else
+                (if s < 34 then
+                  0x1014523873cf67eff8e9621757d72ffe8b2d9467a6f0045deb126664f00cc23f7a3974affaa69d92ef03effb3150b10dd2aff75dc3e3aa126ffeedbcdd4001eff06e4805d961b00abec6aa73416ffc87b4c4a170eff3e00b4a3500ad else
+                  0xff67645d948590ff49eba9535284fffdbacbc26180ffa458b4201879001797ce9c2075000ed976500f70ffd59b5c2dc460ffc26a273b3f54ff78479aea3150ffd999f6d7c54cffdb09bc34a04100bde35e86973100e8480258d32d012fe1b040bb28fff8b2afdf9820ffed94a21abc1d000b739a8002111))) else
+            (if s < 37 then
+              (if s < 36 then
+                0xff91c90166c196ffe7d8f6346192ff8c7c0609d98aff5c1227be7786ff131eaafa4c82ff79a1f79b2263003069de4b6256ffb70c833bd552ffe7d8f6346132ff91c90166c12effe77661873722b else
+                0x100952da0562b6d007dfdd0b9a53d00172fcf9c8639004adcf246ac0cffccdf218d0708ffe40ef1298d046) else
+              (if s < 38 then
+                0x100350a53f57a7f003367bb1bd572ffc4c1a2828d6f003069de4b625b007ca401dd624f00cc23f7a39743007cb3a75a113f009bba1958353b001c37eb7f4f2aff8cc0e583f826ffe81f5f06571eff44de0c779e1affb3150b10dd16ff51828806850f0021400762180af else
+                (if s < 39 then
+                  0x10133e890ee9d9100e8480258d38500e25c66cdb980fff9d183d42878ff97e90728897500695cd7345a7100cd909171d560ffc26a273b3f5d00f395b2720a50ffd999f6d7c545004f92c0b83041011e25fe440230ffceb45d7e8c2d00196d0a8da52900e25c66cdb92100e8480258d31d00cd1a8fd17e111 else
+                  0x1004799ade7e87eff8752857d1c730119a4951e426effb70c833bd55b007ca401dd624b0045deb12666430068d7fb081f3efffceb34623b3affca300289692b009ba6c4649d26ff75dc3e3aa11eff5db5346f021affbd75ec22891700b94fb80f950eff51828806850af)))))) else
+      (if s < 60 then
+        (if s < 50 then
+          (if s < 45 then
+            (if s < 42 then
+              (if s < 41 then
+                0x1006bfe389e38910097460dd5408500d4db0d25588100a88c4b05b8790117f782182a75012f476e027070ffb0e11e94d760ff78479aea315d00f395b2720a55017eee1030a45100f395b2720a4cff78479aea3144ffb0e11e94d741012f476e0270310117f782182a2d00a88c4b05b82900d4db0d2558210097460dd5401d006bfe389e38113 else
+                0xff51828806859700b94fb80f9592ffbd75ec22898aff5db5346f0286ff75dc3e3aa183009ba6c4649d7affca3002896976fffceb34623b670068d7fb081f630045deb126665f007ca401dd6256ffb70c833bd5470119a4951e4232ff8752857d1c2f004799ade7e822f) else
+              (if s < 43 then
+                0x100cd1a8fd17e9100e8480258d38500e25c66cdb98100196d0a8da578ffceb45d7e8c75011e25fe440271004f92c0b83060ffd999f6d7c55d00f395b2720a50ffc26a273b3f4500cd909171d54100695cd7345a30ff97e90728892cfff9d183d4282900e25c66cdb92100e8480258d31d0133e890ee9d111 else
+                (if s < 44 then
+                  0x100214007621896ff518288068592ffb3150b10dd8aff44de0c779e86ffe81f5f065782ff8cc0e583f87b001c37eb7f4f77009bba19583567007cb3a75a116300cc23f7a3975f007ca401dd6253003069de4b6246ffc4c1a2828d33003367bb1bd52f00350a53f57a22f else
+                  0xffe40ef1298d9cffccdf218d0799004adcf246ac9500172fcf9c8669007dfdd0b9a56500952da0562b346))) else
+            (if s < 47 then
+              (if s < 46 then
+                0xffe7766187377eff91c90166c172ffe7d8f634616effb70c833bd54f003069de4b624aff79a1f79b223eff131eaafa4c1eff5c1227be771aff8c7c0609d916ffe7d8f634610eff91c90166c10ab else
+                0x1000b739a800290ffed94a21abc84fff8b2afdf9881012fe1b040bb7900e8480258d37500bde35e869770ffdb09bc34a060ffd999f6d7c554ff78479aea3150ffc26a273b3f4cffd59b5c2dc441000ed976500f31001797ce9c202cffa458b4201828fffdbacbc26120ff49eba953521cff67645d9485111) else
+              (if s < 48 then
+                0xff3e00b4a35096ffc87b4c4a179300abec6aa7348aff06e4805d9686ffeedbcdd40082ff75dc3e3aa17affb3150b10dd76ffaa69d92ef06300cc23f7a397570045deb1266652ffe8b2d9467a32ff8e9621757d2f014523873cf622d else
+                (if s < 49 then
+                  0xff92163f707590ffe011d8176984ff38490901138100b7f7c2fb7d7900e25c66cdb975011766bac33370ffdb09bc34a05d004f92c0b83054ffb0e11e94d75100cd909171d54cffd59b5c2dc445006882f4224131009e52f198d82d01150372321528ff4b6c884ea720fffdbacbc2611cffbd74526225111 else
+                  0xff684c525b2d96ffdb3c36ea819301dffb7ca76b8b00584232374287015354be1f9982ffbd75ec22897affe81f5f065776ffcf381e6c3266ffaa69d92ef05f007cb3a75a11570068d7fb081f52ff79a1f79b2246ffe239b5380833007fd30cab2a2f0109dce8e3dc22f)))) else
+          (if s < 55 then
+            (if s < 52 then
+              (if s < 51 then
+                0xffbfd79af3439d0044097534e1990061b268dfd994ff813c85c53e8d001da8f3aaf889001ce34a29db7cfffa919ff92469007dfdd0b9a55900788f70b2c9349 else
+                0xffb647eb022196ff75025b2888930081f002dc0b8aff0d51f6ddcf86ffac55c7900e82ff75dc3e3aa17affb3150b10dd76ffcf381e6c3263009bba19583556fffceb34623b52ff9539e824eb330006dd57d44e2f00cbc62c2d6922d) else
+              (if s < 53 then
+                0x100d5b84f9f7c9d00d0b033bcb39900886c978531950005081be2c98cffbd2ac3cf5a88ffd962af4ea97cfffa919ff9246500172fcf9c86590011c16f95aa349 else
+                (if s < 54 then
+                  0x0 else
+                  0x1011f7e809e9e6d00952da0562b4900788f70b2c93d0011c16f95aa38fff645f9788424ffdad3b77a5218ff8644a1a807150134fbf2abb60d00e198ca7e9b0900799edbbc4c04a))) else
+            (if s < 57 then
+              (if s < 56 then
+                0x100788f70b2c97f00952da0562b72ffe7d8f634615b0119a4951e424effc4c1a2828d4affe8b2d9467a42ffe239b538083eff9539e824eb3b00350a53f57a2b00c3dc81e00b1efffceb34623b1b004070511f8a16ffce3c52d85b0ad else
+                0x101bd230f7e2b9100104a7e7bb885006882f42241810115b24dda8b7900695cd7345a75006719b37b8671011766bac3336100bde35e86975d011e25fe440255012f476e02705100695cd7345a4d000ed976500f45006882f42241410194f78ba8203100957171de962d00c9310e9fce2900069f43f40520ff9d73e36fdf1cff8a7b156c9c113) else
+              (if s < 58 then
+                0x10011c16f95aa7f00952da0562b6eff91c90166c15aff8752857d1c4f003367bb1bd54aff8e9621757d43007fd30cab2a3f0006dd57d44e3b004799ade7e82700964bb951591f00cc23f7a3971b00b2e9e8f4bb1700ae67af05070ed else
+                (if s < 59 then
+                  0x101caa469268c91002ec79e38a685011c50c2527d8100196d0a8da57900695cd7345a7100e25c66cdb96100e8480258d35cffceb45d7e8c550117f782182a50ff97e90728894d001797ce9c2045009e52f198d84100957171de9631005e244093742900cd909171d520ffd999f6d7c51d0011fce7f36f111 else
+                  0x100350a53f57a92ffe741d11ad18affcb09e59b8286ff9539e824eb82ffb3150b10dd66ffe81f5f065762ffb3150b10dd5f001c37eb7f4f56ffca300289695300350a53f57a32ffe667ee08b822b))))) else
+        (if s < 70 then
+          (if s < 65 then
+            (if s < 62 then
+              (if s < 61 then
+                0x10179a274a2f990ffa458b4201885007e64c9b04180ff4c5be0233a7900196d0a8da5750115b24dda8b7100b7f7c2fb7d61012fe1b040bb5d00196d0a8da55500a88c4b05b850fff9d183d4284cffa458b42018450115037232154100c9310e9fce31005e244093742d014b7bdcf6b829002a9c7cecd020fff2d40586a11d0045d82c5c06113 else
+                0x1004799ade7e896ff8e9621757d8b0001d53bf18587009d7c00562282ff75dc3e3aa166ffbd75ec228962ff75dc3e3aa15eff8cc0e583f857009ba6c4649d53004799ade7e82f002867a9e89522b) else
+              (if s < 63 then
+                0xff0253f89a279cff28f1494b7e98ff45d493755994ffd962af4ea969001ce34a29db64fff645f97884346 else
+                (if s < 64 then
+                  0x10011c16f95aa7300788f70b2c96effe7766187375b004799ade7e84f00350a53f57a4b014523873cf6430109dce8e3dc3f00cbc62c2d693affe667ee08b82b002867a9e89526ff79a1f79b221affa4fb7928140effc9c9be65560ad else
+                  0xff92163f707590ffd59b5c2dc485007e64c9b04179011c50c2527d75006882f4224170ff384909011360fff8b2afdf985d00e25c66cdb95500d4db0d25585100e25c66cdb94cfffdbacbc26144ff4b6c884ea74100069f43f4053100cd909171d52d002a9c7cecd028ffd59b5c2dc41cffaa41daa0d2111))) else
+            (if s < 67 then
+              (if s < 66 then
+                0x1009571d63f40970061b268dfd992ffe7d8f6346187009d7c0056227aff9539e824eb76ffac55c7900e67015354be1f9962ffeedbcdd4005effe81f5f065756ff75dc3e3aa152ff131eaafa4c4700c3dc81e00b3300964bb951592ed else
+                0x1000b739a800290ffd59b5c2dc480ffa458b4201879002ec79e38a67500104a7e7bb870ffe011d8176960ffed94a21abc5d00e8480258d3550097460dd5405100e8480258d34cff49eba9535244fffdbacbc26140ff9d73e36fdf30ffd999f6d7c52cfff2d40586a128ffd59b5c2dc420ff8573956390111) else
+              (if s < 68 then
+                0x101011a12081596fffb15f870b692ff91c90166c18affe7d8f63461830001d53bf1857affcb09e59b8276ff0d51f6ddcf6700584232374262ff06e4805d965eff44de0c779e56ff5db5346f0252ff5c1227be7746fffceb34623b3300cc23f7a3972eff79a1f79b2222f else
+                (if s < 69 then
+                  0xff67fd1c6e799cffaad2589f1f98ffc87b4c4a1794ffbd2ac3cf5a69001da8f3aaf864ffdad3b77a52346 else
+                  0x100d5b84f9f7c96ffcb5bfab1fd92ff91c90166c186ff8e9621757d7affe741d11ad1770081f002dc0b6701dffb7ca76b6300abec6aa7345effb3150b10dd56ffbd75ec228952ff8c7c0609d947004070511f8a3300b2e9e8f4bb2ed)))) else
+          (if s < 75 then
+            (if s < 72 then
+              (if s < 71 then
+                0xffb647eb02219cffb13fcf1f5898ff327c54e496950005081be2c968ff813c85c53e64ff8644a1a807346 else
+                0x0) else
+              (if s < 73 then
+                0xff85003b77ae91000b739a800284ff92163f7075810179a274a2f97901caa469268c7501bd230f7e2b70ff92163f707561000b739a80025d00cd1a8fd17e55006bfe389e38510133e890ee9d4cff67645d948544ffbd7452622540ff8a7b156c9c310011fce7f36f2d0045d82c5c0628ffaa41daa0d220ff85739563901cfe9e7aa791cc113 else
+                (if s < 74 then
+                  0xffe77661873796ffcb5bfab1fd8afffb15f870b6870061b268dfd98300350a53f57a76ff75025b288866ffdb3c36ea8162ffc87b4c4a175eff51828806855700b94fb80f9552ffe7d8f634614700ae67af05072effa4fb79281422d else
+                  0xffa9c4ba3dc79cffeedbcdd4009900190982fdf094ff327c54e4968cffc87b4c4a1788ff45d49375597d00886c978531690061b268dfd965004adcf246ac590134fbf2abb634a))) else
+            (if s < 78 then
+              (if s < 76 then
+                0xffe7766187379300d5b84f9f7c8b01011a12081587009571d63f4083004799ade7e87affb647eb022166ff684c525b2d62ff3e00b4a3505f00214007621856ff518288068552ff91c90166c146ffce3c52d85b32ffc9c9be655622d else
+                (if s < 77 then
+                  0x10081f002dc0b9cffeedbcdd40094ffb13fcf1f588cffaad2589f1f88ff28f1494b7e7d00d0b033bcb3690044097534e164ffccdf218d075900e198ca7e9b349 else
+                  0x0)) else
+              (if s < 79 then
+                0x1010df03d7da89d0081f002dc0b98ffa9c4ba3dc794ffb647eb02218cff67fd1c6e7988ff0253f89a277d00d5b84f9f7c68ffbfd79af34364ffe40ef1298d5900799edbbc4c34a else
+                (if s < 80 then
+                  0x0 else
+                  0x0)))))))
+
+theorem tail7_valid : tail7.valid = true := by decide +kernel
+
+end Nematic.Tile.Catalog

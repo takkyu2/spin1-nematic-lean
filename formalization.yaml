@@ -1,0 +1,240 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Quantum Nematic Order in the Two-Dimensional Spin-One Bilinear–Biquadratic Model",
+    "description": "We prove the existence of zero-temperature quantum nematic (quadrupolar) long-range order together with vanishing long-range spin correlations in the two-dimensional square-lattice spin-1 bilinear–biquadratic model H = ∑_{⟨i,j⟩} [J Sᵢ·Sⱼ − K (Sᵢ·Sⱼ)²] with isotropic nearest-neighbor couplings, K > 0, and no external field. Throughout the closed interval −1/2 ≤ J/K ≤ −979/2000, both the set of local limits of even periodic ground states and the set of translation-invariant energy-density minimizers are nonempty, every even periodic ground-state limit is a translation-invariant energy-density minimizer, and in every state of either class the tensor Bragg weight satisfies b_tensor ≥ 1/250 > 0 while all two-point spin correlations ω(S₀ᵃ Sₓᵇ) vanish as x leaves finite sets. Across the full open interval −1 < J/K < 0, we also prove that distant single-site spin insertions ω(D Sₓᵃ F) vanish for arbitrary local operators D and F, and that every weak cluster point of distant matrix units is central on local tests with a nonempty joint approximate spectrum contained in the uniaxial real symmetric family (1 − p) I/3 + p n nᵀ (0 ≤ p ≤ 1, ‖n‖ = 1); these selection theorems hold both for finite-volume ground-state limits on arbitrary connected infinite graphs of uniformly bounded degree and for all translation-invariant energy-density minimizers on ℤ². All eight comparison targets are formally proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and are independently verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Quantum Nematic Order in the Two-Dimensional Spin-One Bilinear–Biquadratic Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained proof of zero-temperature quantum nematic order, vanishing spin correlations, and uniaxial remote spectral selection in the spin-1 bilinear–biquadratic model. The argument combines two components: (1) parity-preserving color transitions, remote conditioning, and Krein–Milman extreme-point factorization over −1 < J/K < 0 (extended to all translation-invariant energy-density minimizers via positive-density local packing); and (2) bond-centered torus reflection positivity, weak two-outcome local measurements, a sign-changing Fourier test polynomial with certified autocorrelation majorants and rotated-walk infrared bounds, a width-3 variational strip trial state with positive reset completion and two-site orthogonal seam gates, five certified integer Gram matrices on 6- and 9-site supports, and exact rational interpolation across −1/2 ≤ J/K ≤ −979/2000. The complete mathematical roadmap and finite certificate constructions are documented in docs/Proof.md and docs/Certificates.md."
+    },
+    {
+      "title": "Random loop representations for quantum spin systems",
+      "authors": [
+        "Daniel Ueltschi"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/1301.0811",
+      "location": "arXiv:1301.0811, Section 7, Theorem 7.2",
+      "note": "Background reference for the spin-1 bilinear–biquadratic representation and high-dimensional (d ≥ 5) low-temperature quadrupolar order. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Quadrupolar Order in Isotropic Heisenberg Models with Biquadratic Interaction",
+      "authors": [
+        "Kenji Harada",
+        "Naoki Kawashima"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/cond-mat/0109431",
+      "location": "arXiv:cond-mat/0109431, Figures 1 and 2",
+      "note": "Background reference for two-dimensional quantum Monte Carlo evidence of quadrupolar order. No numerical value from this paper enters any Lean statement or estimate."
+    },
+    {
+      "title": "Long-range order for the spin-1 Heisenberg model with a small antiferromagnetic interaction",
+      "authors": [
+        "Benjamin Lees"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/1406.1044",
+      "location": "arXiv:1406.1044 (abstract)",
+      "note": "Background context on reflection positivity and small antiferromagnetic perturbations of the biquadratic model. No result from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/square-xy-bec-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Palomar entry PALOMAR-2026-12-19-000307) used as a template for local state coordinates, finite character orthogonality, infinite-volume estimates, and the independent Challenge layout."
+    },
+    {
+      "id": "https://github.com/takkyu2/square-xxz-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization from which the bond-centered torus reflection arguments and the lane-reversal Gram certification proof (XXZ/Sheet/Gram/Reverse.lean) were adapted."
+    },
+    {
+      "id": "https://github.com/takkyu2/honeycomb-neel-lean",
+      "relationship": "builds-on",
+      "note": "Companion Apache-2.0 formalization whose positive block completion argument in HoneycombLean/Reflection/Completion.lean underlies the reflection completion in Nematic/CompletionC.lean."
+    },
+    {
+      "id": "https://github.com/takkyu2/square-interchange-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization from which the local interface diagnostic, source audit, manifest format, and verification scripts were adapted."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "82B26"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, integer certificate verifiers, verification scripts, and documentation.",
+        "prompting_notes": "The author supplied the physical model, target statements, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and two-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All eight target theorems in Solution.lean and their complete proof dependency closure are proved, with no proof module importing Challenge.lean. Each of the eight independent theorem declarations in Challenge.lean contains one intentional sorry placeholder; these eight placeholders are excluded from the proof sorry counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Nematic.model_faithfulness",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Nematic.nonvacuity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Nematic.periodic",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Nematic.bragg_intensity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Nematic.graph_selection",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Nematic.density_selection",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Nematic.graph_nonvacuity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Nematic.quantum_nematic",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Zero-temperature finite-volume ground states (allowing arbitrary mixtures) are taken before the local thermodynamic limit; the tensor Bragg weight and distant-site limits are then taken with the infinite-volume state fixed, while translation-invariant energy-density minimizers are also treated directly without assuming convergence from finite ground states. The tensor Bragg weight counts all nine ordered component pairs (including both off-diagonal entries ab and ba) and does not subtract a one-point function. Distant sites leave every finite set (cofinite filter). Uniaxiality is formulated through both the joint remote law on arbitrary local words and the nonempty joint approximate spectrum on normalized local vectors, allowing mixtures of different axes and the isotropic value p = 0; strictly positive quadrupolar order is established separately on −1/2 ≤ J/K ≤ −979/2000. The formalization does not claim quadrupolar order beyond J/K = −979/2000, pure-state axis selection, pointwise convergence of quadrupolar two-point functions, dipole vanishing at the endpoints J/K = −1 or 0, or a positive-temperature ordered phase."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on macOS via scripts/verify.sh (a single clean two-worker build with full declaration, axiom, and interface audits) and scripts/compare.sh (Lake Comparator with both Lean's default kernel and con-ron --jobs=2 --verified), with both kernels accepting all eight comparison targets. These checks constitute a local self-assessment and do not constitute independent peer review. See docs/Verification.md for the protocol and measured records."
+  },
+  "alignment": {
+    "targets": [
+      "Nematic.model_faithfulness",
+      "Nematic.nonvacuity",
+      "Nematic.periodic",
+      "Nematic.bragg_intensity",
+      "Nematic.graph_selection",
+      "Nematic.density_selection",
+      "Nematic.graph_nonvacuity",
+      "Nematic.quantum_nematic"
+    ]
+  }
+}

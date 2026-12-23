@@ -1,0 +1,354 @@
+2026-12-23T03:34:32Z
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Project size 112616989 bytes, 283 Lean files.
+Lean files: 283. Verification inputs: 294.
+lean-sha256        1abab0a37d60b0a0bb3f369807c2d7d6e08172a51035e478ef04e8832bc946d3
+inputs-sha256      7c5d4904541ece07ad6b6bb1f1ad639c37744db0d77ad476badd03ab44064c73
+Build directory: <project>/.lake/verify-jpgdqj2s
+One build pass, at most 2 workers, one Lean thread each
+Building 281 modules, longest chain 83.
+Challenge.lean:283:8: warning: declaration uses `sorry`
+Challenge.lean:285:8: warning: declaration uses `sorry`
+Challenge.lean:287:8: warning: declaration uses `sorry`
+Challenge.lean:289:8: warning: declaration uses `sorry`
+Challenge.lean:291:8: warning: declaration uses `sorry`
+Challenge.lean:293:8: warning: declaration uses `sorry`
+Challenge.lean:295:8: warning: declaration uses `sorry`
+Challenge.lean:297:8: warning: declaration uses `sorry`
+[1/281] Built Challenge.lean in 16.5s
+[2/281] Built Nematic/GramKernel.lean in 0.5s
+[3/281] Built Nematic/Model.lean in 5.3s
+[4/281] Built Nematic/DataForkPage0.lean in 10.3s
+[5/281] Built Nematic/DataForkPage1.lean in 10.6s
+[6/281] Built Nematic/DataForkPage2.lean in 12.5s
+[7/281] Built Nematic/DataForkPage3.lean in 10.1s
+[8/281] Built Nematic/DataForkPage4.lean in 9.4s
+[9/281] Built Nematic/DataForkPage5.lean in 11.7s
+[10/281] Built Nematic/DataForkPage6.lean in 11.0s
+[11/281] Built Nematic/DataForkPage7.lean in 10.6s
+[12/281] Built Nematic/DataRectPage0.lean in 0.4s
+[13/281] Built Nematic/DataRectPage1.lean in 0.6s
+[14/281] Built Nematic/DataRectPage2.lean in 0.5s
+[15/281] Built Nematic/DataRectPage3.lean in 0.4s
+[16/281] Built Nematic/DataRectPage4.lean in 0.6s
+[17/281] Built Nematic/DataRectPage5.lean in 0.5s
+[18/281] Built Nematic/DataRectPage6.lean in 0.4s
+[19/281] Built Nematic/DataRectPage7.lean in 0.5s
+[20/281] Built Nematic/DataSquarePage0.lean in 7.7s
+[21/281] Built Nematic/DataSquarePage1.lean in 7.6s
+[22/281] Built Nematic/DataSquarePage2.lean in 8.0s
+[23/281] Built Nematic/DataSquarePage3.lean in 8.1s
+[24/281] Built Nematic/DataSquarePage4.lean in 8.6s
+[25/281] Built Nematic/DataSquarePage5.lean in 7.9s
+[26/281] Built Nematic/DataSquarePage6.lean in 7.4s
+[27/281] Built Nematic/DataSquarePage7.lean in 8.2s
+[28/281] Built Nematic/DataStarPage0.lean in 0.4s
+[29/281] Built Nematic/DataStarPage1.lean in 0.4s
+[30/281] Built Nematic/DataStarPage2.lean in 0.4s
+[31/281] Built Nematic/DataStarPage3.lean in 0.5s
+[32/281] Built Nematic/DataTailPage0.lean in 31.7s
+[33/281] Built Nematic/DataTailPage1.lean in 32.7s
+[34/281] Built Nematic/DataTailPage2.lean in 41.5s
+[35/281] Built Nematic/DataTailPage3.lean in 40.5s
+[36/281] Built Nematic/GramRegions.lean in 0.4s
+[37/281] Built Nematic/GramReverse.lean in 3.8s
+[38/281] Built Nematic/Local.lean in 6.3s
+[39/281] Built Nematic/Algebra.lean in 5.2s
+[40/281] Built Nematic/CheckForkPage0.lean in 46.3s
+[41/281] Built Nematic/CheckForkPage1.lean in 49.5s
+[42/281] Built Nematic/CheckForkPage2.lean in 62.3s
+[43/281] Built Nematic/CheckForkPage3.lean in 62.7s
+[44/281] Built Nematic/CheckForkPage4.lean in 72.5s
+[45/281] Built Nematic/CheckForkPage5.lean in 69.6s
+[46/281] Built Nematic/CheckForkPage6.lean in 51.9s
+[47/281] Built Nematic/CheckForkPage7.lean in 59.4s
+[48/281] Built Nematic/CheckRectPage0.lean in 1.7s
+[49/281] Built Nematic/CheckRectPage1.lean in 1.2s
+[50/281] Built Nematic/CheckRectPage2.lean in 0.7s
+[51/281] Built Nematic/CheckRectPage3.lean in 0.6s
+[52/281] Built Nematic/CheckRectPage4.lean in 0.6s
+[53/281] Built Nematic/CheckRectPage5.lean in 0.5s
+[54/281] Built Nematic/CheckRectPage6.lean in 0.7s
+[55/281] Built Nematic/CheckRectPage7.lean in 1.0s
+[56/281] Built Nematic/CheckSquarePage0.lean in 59.5s
+[57/281] Built Nematic/CheckSquarePage1.lean in 64.4s
+[58/281] Built Nematic/CheckSquarePage2.lean in 63.4s
+[59/281] Built Nematic/CheckSquarePage3.lean in 41.6s
+[60/281] Built Nematic/CheckSquarePage4.lean in 41.1s
+[61/281] Built Nematic/CheckSquarePage5.lean in 42.5s
+[62/281] Built Nematic/CheckSquarePage6.lean in 36.7s
+[63/281] Built Nematic/CheckSquarePage7.lean in 44.1s
+[64/281] Built Nematic/CheckStarPage0.lean in 1.0s
+[65/281] Built Nematic/CheckStarPage1.lean in 0.8s
+[66/281] Built Nematic/CheckStarPage2.lean in 0.8s
+[67/281] Built Nematic/CheckStarPage3.lean in 0.8s
+[68/281] Built Nematic/CheckTailPage0.lean in 176.4s
+[69/281] Built Nematic/CheckTailPage1.lean in 150.5s
+[70/281] Built Nematic/CheckTailPage2.lean in 150.4s
+[71/281] Built Nematic/CheckTailPage3.lean in 210.0s
+[72/281] Built Nematic/CompletionC.lean in 6.1s
+[73/281] Built Nematic/GramRadix.lean in 4.1s
+[74/281] Built Nematic/Hidden.lean in 3.3s
+[75/281] Built Nematic/CrossBound.lean in 4.2s
+[76/281] Built Nematic/Diagonal.lean in 4.4s
+[77/281] Built Nematic/GramRecovery.lean in 3.6s
+[78/281] Built Nematic/Ground.lean in 4.8s
+[79/281] Built Nematic/Transfer.lean in 3.3s
+[80/281] Built Nematic/Channel.lean in 2.9s
+[81/281] Built Nematic/GramCoeff.lean in 2.8s
+[82/281] Built Nematic/Panel.lean in 3.7s
+[83/281] Built Nematic/Split.lean in 3.3s
+[84/281] Built Nematic/Torus.lean in 5.2s
+[85/281] Built Nematic/Chain.lean in 3.1s
+[86/281] Built Nematic/GramBounds.lean in 3.0s
+[87/281] Built Nematic/MirrorLine.lean in 3.6s
+[88/281] Built Nematic/ReflectUnit.lean in 2.6s
+[89/281] Built Nematic/Reset.lean in 3.6s
+[90/281] Built Nematic/Thermodynamics.lean in 3.0s
+[91/281] Built Nematic/Completed.lean in 2.9s
+[92/281] Built Nematic/Copies.lean in 3.8s
+[93/281] Built Nematic/GramPositive.lean in 4.3s
+[94/281] Built Nematic/Kernel.lean in 3.8s
+[95/281] Built Nematic/MirrorCost.lean in 3.0s
+[96/281] Built Nematic/Perron.lean in 4.2s
+[97/281] Built Nematic/Bragg.lean in 3.3s
+[98/281] Built Nematic/Comparison.lean in 4.8s
+[99/281] Built Nematic/EndPoints.lean in 3.2s
+[100/281] Built Nematic/ReflectLoss.lean in 2.6s
+[101/281] Built Nematic/Rows.lean in 3.3s
+[102/281] Built Nematic/Cost.lean in 2.9s
+[103/281] Built Nematic/Packing.lean in 2.5s
+[104/281] Built Nematic/ReflectTotal.lean in 3.4s
+[105/281] Built Nematic/Batch.lean in 2.5s
+[106/281] Built Nematic/Walk.lean in 3.0s
+[107/281] Built Nematic/Paths.lean in 2.8s
+[108/281] Built Nematic/Signs.lean in 3.4s
+[109/281] Built Nematic/Rotation.lean in 2.8s
+[110/281] Built Nematic/Remote.lean in 2.6s
+[111/281] Built Nematic/Push.lean in 2.9s
+[112/281] Built Nematic/Sampling.lean in 3.8s
+[113/281] Built Nematic/Slab.lean in 3.9s
+[114/281] Built Nematic/Rays.lean in 2.8s
+[115/281] Built Nematic/Splitting.lean in 3.9s
+[116/281] Built Nematic/Factor.lean in 4.2s
+[117/281] Built Nematic/Form.lean in 3.7s
+[118/281] Built Nematic/BatchScore.lean in 3.5s
+[119/281] Built Nematic/Cancellation.lean in 3.7s
+[120/281] Built Nematic/Orientation.lean in 5.7s
+[121/281] Built Nematic/SeamGate.lean in 2.7s
+[122/281] Built Nematic/Penalty.lean in 4.6s
+[123/281] Built Nematic/Seams.lean in 2.9s
+[124/281] Built Nematic/TestCost.lean in 3.6s
+[125/281] Built Nematic/Tilt.lean in 4.7s
+[126/281] Built Nematic/Deficit.lean in 4.6s
+[127/281] Built Nematic/Marginals.lean in 3.7s
+[128/281] Built Nematic/TestEval.lean in 3.5s
+[129/281] Built Nematic/Gaussian.lean in 4.1s
+[130/281] Built Nematic/Reach.lean in 3.7s
+[131/281] Built Nematic/Sheet.lean in 4.3s
+[132/281] Built Nematic/SixBonds.lean in 6.2s
+[133/281] Built Nematic/Condition.lean in 4.4s
+[134/281] Built Nematic/Coupler.lean in 3.9s
+[135/281] Built Nematic/Instrument.lean in 4.2s
+[136/281] Built Nematic/Restrict.lean in 3.5s
+[137/281] Built Nematic/Axis.lean in 3.7s
+[138/281] Built Nematic/GateTotal.lean in 3.9s
+[139/281] Built Nematic/Quiet.lean in 3.4s
+[140/281] Built Nematic/Dipole.lean in 3.1s
+[141/281] Built Nematic/Exhaust.lean in 2.9s
+[142/281] Built Nematic/Measure.lean in 3.5s
+[143/281] Built Nematic/Placement.lean in 3.8s
+[144/281] Built Nematic/Positive.lean in 2.8s
+[145/281] Built Nematic/Values.lean in 3.0s
+[146/281] Built Nematic/Selector.lean in 4.3s
+[147/281] Built Nematic/Weak.lean in 3.4s
+[148/281] Built Nematic/Selected.lean in 2.6s
+[149/281] Built Nematic/Source.lean in 3.5s
+[150/281] Built Nematic/LocalProbe.lean in 8.4s
+[151/281] Built Nematic/Perturb.lean in 3.3s
+[152/281] Built Nematic/Translation.lean in 2.4s
+[153/281] Built Nematic/Density.lean in 2.5s
+[154/281] Built Nematic/FirstMoment.lean in 3.8s
+[155/281] Built Nematic/ProbeSite.lean in 8.5s
+[156/281] Built Nematic/Frame.lean in 5.4s
+[157/281] Built Nematic/SpectrumExists.lean in 3.2s
+[158/281] Built Nematic/Between.lean in 3.5s
+[159/281] Built Nematic/Claims.lean in 2.7s
+[160/281] Built Nematic/Kick.lean in 3.7s
+[161/281] Built Nematic/Excitation.lean in 3.4s
+[162/281] Built Nematic/Correlation.lean in 4.3s
+[163/281] Built Nematic/BondMoment.lean in 5.6s
+[164/281] Built Nematic/TensorBound.lean in 3.7s
+[165/281] Built Nematic/Envelope.lean in 4.5s
+[166/281] Built Nematic/KernelBound.lean in 6.1s
+[167/281] Built Nematic/Static.lean in 4.4s
+[168/281] Built Nematic/Zone.lean in 5.8s
+[169/281] Built Nematic/Functional.lean in 3.9s
+[170/281] Built Nematic/Grid.lean in 4.0s
+[171/281] Built Nematic/Overlap.lean in 3.9s
+[172/281] Built Nematic/Fejer.lean in 3.9s
+[173/281] Built Nematic/Plane.lean in 3.2s
+[174/281] Built Nematic/Infrared.lean in 4.1s
+[175/281] Built Nematic/Harmonic.lean in 3.7s
+[176/281] Built Nematic/Detection.lean in 3.3s
+[177/281] Built Nematic/RootPoly.lean in 3.1s
+[178/281] Built Nematic/Singularity.lean in 4.9s
+[179/281] Built Nematic/Walks.lean in 3.9s
+[180/281] Built Nematic/Remainder.lean in 3.4s
+[181/281] Built Nematic/Tangent.lean in 4.2s
+[182/281] Built Nematic/Budget.lean in 3.4s
+[183/281] Built Nematic/Mirror.lean in 2.6s
+[184/281] Built Nematic/PointGroup.lean in 2.6s
+[185/281] Built Nematic/Ledger.lean in 4.3s
+[186/281] Built Nematic/Products.lean in 2.5s
+[187/281] Built Nematic/Trial.lean in 5.0s
+[188/281] Built Nematic/Amplitudes.lean in 2.9s
+[189/281] Built Nematic/Angular.lean in 3.5s
+[190/281] Built Nematic/AutoCorrelation.lean in 3.2s
+[191/281] Built Nematic/Blocks.lean in 3.4s
+[192/281] Built Nematic/Ladder.lean in 2.7s
+[193/281] Built Nematic/Stationary.lean in 4.3s
+[194/281] Built Nematic/Letters.lean in 3.1s
+[195/281] Built Nematic/Majorize.lean in 3.3s
+[196/281] Built Nematic/ScalarOp.lean in 4.2s
+[197/281] Built Nematic/Tables.lean in 3.2s
+[198/281] Built Nematic/ZeroLevel.lean in 3.0s
+[199/281] Built Nematic/Digits.lean in 3.7s
+[200/281] Built Nematic/GateEval.lean in 5.0s
+[201/281] Built Nematic/IntegerWalk.lean in 3.9s
+[202/281] Built Nematic/StripData.lean in 4.0s
+[203/281] Built Nematic/Vocabulary.lean in 8.2s
+[204/281] Built Nematic/BudgetNum.lean in 4.0s
+[205/281] Built Nematic/Receipts.lean in 139.5s
+[206/281] Built Nematic/Responses.lean in 3.2s
+[207/281] Built Nematic/Prices.lean in 4.4s
+[208/281] Built Nematic/Tile.lean in 3.0s
+[209/281] Built Nematic/Witness.lean in 20.1s
+[210/281] Built Nematic/FoldPrice.lean in 3.7s
+[211/281] Built Nematic/ShortRow.lean in 5.6s
+[212/281] Built Nematic/TileLift.lean in 3.1s
+[213/281] Built Nematic/Deck.lean in 3.0s
+[214/281] Built Nematic/FilterData.lean in 39.6s
+[215/281] Built Nematic/TableFork.lean in 23.1s
+[216/281] Built Nematic/TableRect.lean in 15.8s
+[217/281] Built Nematic/TableSquareA.lean in 15.7s
+[218/281] Built Nematic/TableSquareB.lean in 9.1s
+[219/281] Built Nematic/TableStar.lean in 18.0s
+[220/281] Built Nematic/TableTailA.lean in 25.3s
+[221/281] Built Nematic/TableTailB.lean in 25.6s
+[222/281] Built Nematic/TableTailC.lean in 16.8s
+[223/281] Built Nematic/TailHead.lean in 7.9s
+[224/281] Built Nematic/FilterSign.lean in 6.4s
+[225/281] Built Nematic/Geometry.lean in 3.5s
+[226/281] Built Nematic/FilterCap.lean in 12.5s
+[227/281] Built Nematic/FilterSums.lean in 23.2s
+[228/281] Built Nematic/Shuffle.lean in 3.5s
+[229/281] Built Nematic/FilterBound.lean in 7.0s
+[230/281] Built Nematic/TileFrame.lean in 3.1s
+[231/281] Built Nematic/Eight.lean in 3.2s
+[232/281] Built Nematic/Motion.lean in 4.0s
+[233/281] Built Nematic/PatchFork.lean in 5.1s
+[234/281] Built Nematic/PatchRect.lean in 4.5s
+[235/281] Built Nematic/PatchSquare.lean in 5.6s
+[236/281] Built Nematic/PatchStar.lean in 4.4s
+[237/281] Built Nematic/PatchTail.lean in 5.9s
+[238/281] Built Nematic/Charges.lean in 10.1s
+[239/281] Built Nematic/TileSigns.lean in 3.9s
+[240/281] Built Nematic/Collect.lean in 3.2s
+[241/281] Built Nematic/Interval.lean in 3.4s
+[242/281] Built Nematic/OrbitKey.lean in 3.1s
+[243/281] Built Nematic/OrbitCover.lean in 2.9s
+[244/281] Built Nematic/ParityAction.lean in 3.1s
+[245/281] Built Nematic/ParityPositive.lean in 3.7s
+[246/281] Built Nematic/RectCode.lean in 5.4s
+[247/281] Built Nematic/OrbitPacking.lean in 3.5s
+[248/281] Built Nematic/ScoreRows.lean in 5.2s
+[249/281] Built Nematic/AtlasFork.lean in 4.1s
+[250/281] Built Nematic/AtlasRect.lean in 3.2s
+[251/281] Built Nematic/AtlasSquare.lean in 3.9s
+[252/281] Built Nematic/AtlasStar.lean in 2.5s
+[253/281] Built Nematic/AtlasTail.lean in 3.1s
+[254/281] Built Nematic/FastRows.lean in 2.9s
+[255/281] Built Nematic/AssembleFork0.lean in 71.4s
+[256/281] Built Nematic/AssembleFork1.lean in 87.1s
+[257/281] Built Nematic/AssembleFork2.lean in 103.0s
+[258/281] Built Nematic/AssembleRect.lean in 18.7s
+[259/281] Built Nematic/AssembleSquare0.lean in 205.2s
+[260/281] Built Nematic/AssembleSquare1.lean in 196.4s
+[261/281] Built Nematic/AssembleSquare2.lean in 192.3s
+[262/281] Built Nematic/AssembleSquare3.lean in 154.3s
+[263/281] Built Nematic/AssembleStar.lean in 12.7s
+[264/281] Built Nematic/AssembleTail0.lean in 88.6s
+[265/281] Built Nematic/AssembleTail1.lean in 75.3s
+[266/281] Built Nematic/AssembleTail2.lean in 73.9s
+[267/281] Built Nematic/AssembleTail3.lean in 76.4s
+[268/281] Built Nematic/AssembleTail4.lean in 76.9s
+[269/281] Built Nematic/AssembleTail5.lean in 88.0s
+[270/281] Built Nematic/CoverFork.lean in 33.6s
+[271/281] Built Nematic/CoverRect.lean in 5.8s
+[272/281] Built Nematic/CoverSquare.lean in 19.9s
+[273/281] Built Nematic/CoverStar.lean in 4.7s
+[274/281] Built Nematic/CoverTail.lean in 23.6s
+[275/281] Built Nematic/BoundFork.lean in 4.9s
+[276/281] Built Nematic/BoundRect.lean in 3.5s
+[277/281] Built Nematic/BoundSquare.lean in 3.5s
+[278/281] Built Nematic/BoundStar.lean in 2.9s
+[279/281] Built Nematic/BoundTail.lean in 7.4s
+[280/281] Built Nematic/Order.lean in 2.7s
+[281/281] Built Solution.lean in 2.3s
+'Nematic.model_faithfulness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nematic.nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nematic.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nematic.bragg_intensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nematic.graph_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nematic.density_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nematic.graph_nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nematic.quantum_nematic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.model_faithfulness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.bragg_intensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.graph_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.graph_nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.quantum_nematic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 8 public and 8 restated theorems.
+Checked module inventory for all 280 solution modules.
+Solution implementation details for 23 recursive definitions.
+Solution checked all 13060 kernel declarations, including 10854 theorems and 2082 definitions.
+Exact theorem type checked for Nematic.model_faithfulness.
+Exact theorem type checked for Nematic.nonvacuity.
+Exact theorem type checked for Nematic.periodic.
+Exact theorem type checked for Nematic.bragg_intensity.
+Exact theorem type checked for Nematic.graph_selection.
+Exact theorem type checked for Nematic.density_selection.
+Exact theorem type checked for Nematic.graph_nonvacuity.
+Exact theorem type checked for Nematic.quantum_nematic.
+Challenge model implementation details for 1 recursive definitions.
+Challenge model checked all 97 kernel declarations, including 11 theorems and 83 definitions.
+8 independent statement placeholders, outside the solution.
+The two copies of the complete model and goals match.
+Local interface diagnostic only. No export or kernel replay.
+comparator.json declarations and dependencies match for 8 targets
+artifact-sha256    aa8ed37345840a85d518b3c4a23eab3231ef086601e64e2689942488d41cce7a
+All local Lean checks passed in 2354.9 seconds.
+     2355.26 real      3456.77 user       467.62 sys
+          5931204608  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            47270327  page reclaims
+              946995  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              338893  voluntary context switches
+            31239511  involuntary context switches
+         42674709612  instructions retired
+         10983210768  cycles elapsed
+           171770504  peak memory footprint
+2026-12-23T04:13:48Z
+verify.sh status 0

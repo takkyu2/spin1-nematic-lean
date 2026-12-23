@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Nematic.model_faithfulness",
+    "Nematic.nonvacuity",
+    "Nematic.periodic",
+    "Nematic.bragg_intensity",
+    "Nematic.graph_selection",
+    "Nematic.density_selection",
+    "Nematic.graph_nonvacuity",
+    "Nematic.quantum_nematic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
